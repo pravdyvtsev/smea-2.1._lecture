@@ -1,0 +1,2573 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="briefing">
+  <title>Тема 2.1. Етапи стратегічного управління та особливості формування стратегії підприємництва</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces: warm stone-white paper */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+
+      /* Ink */
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+
+      /* Rules */
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+
+      /* Accents */
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --tertiary: #785008;
+      --tertiary-container: #f5e6c4;
+      --error: #b42318;
+      --error-container: #fdeceb;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+
+      /* Fonts */
+      --font-headline: 'Source Serif 4', Georgia, serif;
+      --font-body: 'Inter', sans-serif;
+      --font-label: 'IBM Plex Mono', monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+
+      /* Style effects */
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --badge-radius: 2px;
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.08em;
+
+      /* Semantic */
+      --positive: #2b6e52;
+      --positive-container: #e6f2ec;
+      --warning: #d99000;
+      --focus: #1f4e5f;
+
+      /* Type scale (Narrative) */
+      --display-size: clamp(2.125rem, 1.35rem + 2.8vw, 3.35rem);
+      --headline-size: clamp(1.625rem, 1.2rem + 1.5vw, 2.25rem);
+      --subhead-size: clamp(1.1875rem, 1.05rem + 0.5vw, 1.4375rem);
+      --body-size: clamp(1rem, 0.96rem + 0.2vw, 1.09375rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      position: static !important;
+    }
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2.5px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Layout container */
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-2xl);
+      padding: var(--space-xl) var(--space-lg) var(--space-3xl);
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .page-grid * {
+      min-width: 0;
+    }
+
+    /* Dossier Bar (Defining Treatment 1) */
+    .dossier-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .dossier-bar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .dossier-pill {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.75rem;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+      white-space: nowrap;
+    }
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* Editorial Headings (Defining Treatment 2) */
+    .hero-title {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 600;
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.1;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-md);
+      max-width: 26ch;
+    }
+    .section-title {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 600;
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.15;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-sm);
+    }
+    .standfirst {
+      font-family: var(--font-body);
+      font-size: var(--subhead-size);
+      font-weight: 600;
+      line-height: 1.45;
+      color: var(--secondary);
+      margin: 0 0 var(--space-lg);
+      max-width: 65ch;
+    }
+    h3 {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--on-surface);
+      margin: var(--space-lg) 0 var(--space-sm);
+    }
+    h4 {
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      font-weight: 700;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-xs);
+    }
+    p {
+      margin: 0 0 var(--space-md);
+      max-width: 68ch;
+    }
+    ul, ol {
+      margin: 0 0 var(--space-md);
+      padding-left: var(--space-lg);
+      max-width: 65ch;
+    }
+    li {
+      margin-bottom: var(--space-xs);
+    }
+
+    /* Crisp White Figure Cards (Defining Treatment 3) */
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+    .figure-card .value {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: clamp(1.75rem, 1.4rem + 1vw, 2.35rem);
+      line-height: 1.1;
+      font-variant-numeric: lining-nums tabular-nums;
+      color: var(--on-surface);
+      margin-bottom: var(--space-xs);
+    }
+    .figure-card .label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: var(--space-xs);
+    }
+    .figure-card .desc {
+      font-size: 0.92rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+      line-height: 1.45;
+    }
+
+    /* Index Badges (Defining Treatment 4) */
+    .index-num {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      color: var(--secondary);
+      background: var(--surface-container);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+      display: inline-block;
+      line-height: 1.2;
+    }
+
+    /* Warm Stone Callout (Defining Treatment 5) */
+    .aside-box {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-lg);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+    }
+    .aside-box-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: var(--space-xs);
+      display: block;
+    }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-md);
+      margin-bottom: var(--space-lg);
+    }
+
+    /* Structured Navigation Bar */
+    .topic-nav-panel {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+    }
+    .topic-nav-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      margin-bottom: var(--space-md);
+    }
+    .progress-track {
+      width: 100%;
+      height: 6px;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded);
+      overflow: hidden;
+      margin-top: var(--space-xs);
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--secondary);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .topic-nav-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+    .nav-link-card {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      padding: var(--space-sm) var(--space-md);
+      min-height: 44px;
+      text-decoration: none;
+      color: var(--on-surface);
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .nav-link-card:hover {
+      background: var(--surface-container);
+      border-color: var(--secondary);
+    }
+    .nav-link-card.is-studied {
+      background: var(--positive-container);
+      border-color: var(--positive);
+    }
+    .nav-link-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-xs);
+    }
+    .nav-link-num {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--secondary);
+    }
+    .nav-link-status {
+      font-family: var(--font-label);
+      font-size: 0.7rem;
+      color: var(--positive);
+      font-weight: 600;
+    }
+    .nav-link-title {
+      font-size: 0.875rem;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-primary:hover {
+      background: var(--secondary);
+    }
+    .btn-secondary {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border-color: var(--outline-variant);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-container);
+    }
+    .btn-secondary[aria-pressed="true"],
+    .btn-study[aria-pressed="true"] {
+      background: var(--positive-container);
+      color: var(--positive);
+      border-color: var(--positive);
+    }
+    .btn-study {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      font-size: 0.8125rem;
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: var(--card-border);
+    }
+    .btn-study:hover {
+      background: var(--surface-container);
+    }
+    .btn-chip {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      font-size: 0.875rem;
+      font-weight: 600;
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: var(--card-border);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .btn-chip:hover {
+      background: var(--surface-container);
+    }
+    .btn-chip.active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    /* Tags & Chips */
+    .tag {
+      display: inline-block;
+      padding: 0.125rem 0.5rem;
+      border-radius: var(--rounded);
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      font-weight: 600;
+      background: var(--tertiary-container);
+      color: var(--tertiary);
+    }
+    .tag-prescriptive {
+      background: var(--surface-container);
+      color: var(--secondary);
+    }
+    .tag-descriptive {
+      background: var(--tertiary-container);
+      color: var(--tertiary);
+    }
+    .tag-integrative {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    /* Adaptive 2-column Grids */
+    .two-col {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .two-col-equal {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .smart-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+      gap: var(--space-sm);
+      margin: var(--space-md) 0;
+    }
+    .smart-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-top: 3px solid var(--secondary);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+    }
+    .smart-letter {
+      font-family: var(--font-headline);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--secondary);
+      line-height: 1;
+      margin-bottom: var(--space-xs);
+    }
+
+    /* Interactive Stage Explorer (Section 1) */
+    .stage-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .stage-pill-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--on-surface);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .stage-pill-btn:hover {
+      background: var(--surface-container);
+    }
+    .stage-pill-btn.active {
+      background: var(--secondary);
+      color: var(--on-primary);
+      border-color: var(--secondary);
+    }
+    .svg-interactive-box {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      min-height: 360px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .svg-node {
+      cursor: pointer;
+      transition: opacity var(--dur-micro) var(--ease-out);
+    }
+    .svg-node:hover rect,
+    .svg-node:hover circle {
+      stroke: var(--secondary);
+      stroke-width: 2.5;
+    }
+    .svg-caption {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin-top: var(--space-sm);
+    }
+
+    /* Form Controls */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+      align-items: end;
+      margin-bottom: var(--space-md);
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .text-input, .select-input {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-size: 0.9375rem;
+      width: 100%;
+    }
+    .select-input {
+      padding-right: var(--space-xl);
+    }
+    .mission-output {
+      background: var(--surface-container);
+      border-left: 4px solid var(--primary-container);
+      padding: var(--space-md) var(--space-lg);
+      border-radius: var(--rounded);
+      font-family: var(--font-headline);
+      font-size: 1.125rem;
+      line-height: 1.5;
+      color: var(--on-surface);
+    }
+
+    /* Slider & Turbulence Simulator (Section 3) */
+    .slider-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      gap: var(--space-md);
+      margin-bottom: var(--space-md);
+    }
+    .slider-control {
+      flex: 1 1 260px;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    input[type="range"] {
+      width: 100%;
+      height: 44px;
+      accent-color: var(--secondary);
+      cursor: pointer;
+    }
+    .num-input-box {
+      width: 100px;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      font-family: var(--font-label);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--on-surface);
+      text-align: center;
+    }
+    .ratio-bar {
+      display: flex;
+      height: 14px;
+      border-radius: var(--rounded);
+      overflow: hidden;
+      background: var(--surface-container-high);
+      margin: var(--space-sm) 0;
+    }
+    .ratio-det {
+      background: var(--data-1);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .ratio-stoch {
+      background: var(--data-2);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      margin: var(--space-md) 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9375rem;
+    }
+    thead th {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--on-surface);
+      background: var(--surface-container);
+      padding: var(--space-md);
+      border-bottom: var(--section-rule);
+      white-space: nowrap;
+    }
+    tbody td {
+      padding: var(--space-md);
+      border-bottom: var(--card-border);
+      vertical-align: top;
+    }
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+    tbody tr:hover {
+      background: var(--background);
+    }
+    .num-cell {
+      font-family: var(--font-label);
+      font-variant-numeric: tabular-nums;
+      color: var(--secondary);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* Filter Toolbar */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      margin: var(--space-md) 0;
+    }
+
+    /* Quiz & Self-check */
+    .quiz-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      margin-bottom: var(--space-md);
+    }
+    .quiz-question-head {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .quiz-options {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-sm);
+    }
+    .quiz-opt-btn {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      text-align: left;
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      font-size: 0.9375rem;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .quiz-opt-btn:hover:not(:disabled) {
+      background: var(--surface-container);
+      border-color: var(--secondary);
+    }
+    .quiz-opt-btn.is-correct {
+      background: var(--positive-container);
+      border-color: var(--positive);
+      color: var(--on-surface);
+      font-weight: 600;
+    }
+    .quiz-opt-btn.is-wrong {
+      background: var(--error-container);
+      border-color: var(--error);
+      color: var(--on-surface);
+    }
+    .quiz-feedback {
+      margin-top: var(--space-sm);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+    .quiz-feedback.correct {
+      background: var(--positive-container);
+      color: var(--positive);
+      border-left: 3px solid var(--positive);
+    }
+    .quiz-feedback.wrong {
+      background: var(--error-container);
+      color: var(--error);
+      border-left: 3px solid var(--error);
+    }
+
+    /* Seminar Questions (Collapsible Details) */
+    details.seminar-item {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      margin-bottom: var(--space-sm);
+    }
+    details.seminar-item summary {
+      cursor: pointer;
+      font-weight: 600;
+      min-height: 44px;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+    details.seminar-item summary::-webkit-details-marker {
+      display: none;
+    }
+    .seminar-answer {
+      margin-top: var(--space-md);
+      padding-top: var(--space-sm);
+      border-top: var(--card-border);
+      color: var(--on-surface-variant);
+      font-size: 0.9375rem;
+    }
+
+    /* Container queries for card-wrapper */
+    .card-wrapper {
+      container-type: inline-size;
+    }
+    .card-inner-split {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-md);
+    }
+    @container (min-width: 520px) {
+      .card-inner-split {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    /* Reveal animation */
+    .reveal-block {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+    }
+    .reveal-block.pre-reveal {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+
+    /* Mobile breakpoint */
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md) var(--space-md) var(--space-2xl);
+        gap: var(--space-xl);
+      }
+      .two-col,
+      .two-col-equal {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .figure-card {
+        padding: var(--space-md);
+      }
+      thead th, tbody td {
+        padding: var(--space-sm);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+
+    <!-- HEADER & OVERVIEW -->
+    <header>
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">Тема 2.1</span>
+          <span class="dossier-meta">Стратегічне управління підприємницькою діяльністю · Бакалаврат · 2 год.</span>
+        </div>
+        <span class="dossier-meta">Навчальний посібник</span>
+      </div>
+
+      <h1 class="hero-title">Етапи стратегічного управління та особливості формування стратегії підприємництва</h1>
+      <p class="standfirst">Системний путівник лекційним матеріалом: від циклічної послідовності управлінських етапів і побудови дерева цілей до адаптації стратегії в умовах високої турбулентності та десяти шкіл Г. Мінцберга.</p>
+
+      <div class="kpi-grid">
+        <div class="figure-card">
+          <div class="label">Структура лекції</div>
+          <div class="value">04</div>
+          <p class="desc">Ключові питання теми: етапи, орієнтири, чинники середовища та школи</p>
+        </div>
+        <div class="figure-card">
+          <div class="label">Управлінський цикл</div>
+          <div class="value">08</div>
+          <p class="desc">Взаємопов'язаних етапів: від місії до стратегічного коригування</p>
+        </div>
+        <div class="figure-card">
+          <div class="label">Горизонт планування</div>
+          <div class="value">3–10</div>
+          <p class="desc">Років — стандартний діапазон довгострокових стратегічних цілей</p>
+        </div>
+        <div class="figure-card">
+          <div class="label">Теоретичні школи</div>
+          <div class="value">10</div>
+          <p class="desc">Підходів до формування стратегії за класифікацією Г. Мінцберга</p>
+        </div>
+      </div>
+
+      <!-- STRUCTURED TOPIC NAVIGATION -->
+      <nav class="topic-nav-panel" aria-label="Навігація за питаннями теми">
+        <div class="topic-nav-header">
+          <div>
+            <span class="dossier-meta">Маршрут опрацювання теми</span>
+            <div id="study-progress-label" style="font-weight: 600; font-size: 0.95rem;">Прогрес: 0 з 4 питань опрацьовано</div>
+          </div>
+          <div style="min-width: 220px; flex: 0 1 280px;">
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" id="study-progress-bar-wrap">
+              <div class="progress-fill" id="study-progress-fill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="topic-nav-links">
+          <a href="#q1" class="nav-link-card" id="nav-card-q1">
+            <div class="nav-link-top">
+              <span class="nav-link-num">01</span>
+              <span class="nav-link-status" id="nav-status-q1"></span>
+            </div>
+            <span class="nav-link-title">Етапи процесу стратегічного управління</span>
+          </a>
+          <a href="#q2" class="nav-link-card" id="nav-card-q2">
+            <div class="nav-link-top">
+              <span class="nav-link-num">02</span>
+              <span class="nav-link-status" id="nav-status-q2"></span>
+            </div>
+            <span class="nav-link-title">Місія, бачення та дерево цілей</span>
+          </a>
+          <a href="#q3" class="nav-link-card" id="nav-card-q3">
+            <div class="nav-link-top">
+              <span class="nav-link-num">03</span>
+              <span class="nav-link-status" id="nav-status-q3"></span>
+            </div>
+            <span class="nav-link-title">Чинники в мінливому середовищі</span>
+          </a>
+          <a href="#q4" class="nav-link-card" id="nav-card-q4">
+            <div class="nav-link-top">
+              <span class="nav-link-num">04</span>
+              <span class="nav-link-status" id="nav-status-q4"></span>
+            </div>
+            <span class="nav-link-title">Школи менеджменту (Г. Мінцберг)</span>
+          </a>
+          <a href="#summary" class="nav-link-card">
+            <div class="nav-link-top">
+              <span class="nav-link-num">05</span>
+              <span class="nav-link-status"></span>
+            </div>
+            <span class="nav-link-title">Ключові висновки теми</span>
+          </a>
+          <a href="#selfcheck" class="nav-link-card">
+            <div class="nav-link-top">
+              <span class="nav-link-num">06</span>
+              <span class="nav-link-status" id="nav-quiz-score"></span>
+            </div>
+            <span class="nav-link-title">Блок самоконтролю</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- QUESTION 1 -->
+    <section id="q1" class="reveal-block" aria-labelledby="q1-heading">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">Питання 01</span>
+          <span class="dossier-meta">Послідовність та зміст етапів · ~30 хв</span>
+        </div>
+        <button type="button" class="btn btn-study" id="btn-study-q1" aria-pressed="false" onclick="toggleStudied('q1')">
+          Позначити опрацьованим
+        </button>
+      </div>
+
+      <h2 id="q1-heading" class="section-title">Послідовність та зміст основних етапів процесу стратегічного управління</h2>
+      <p class="standfirst">Стратегічне управління — це динамічна сукупність взаємопов'язаних процесів, яка забезпечує виживання та довгострокову конкурентоспроможність підприємства в мінливому середовищі.</p>
+
+      <div class="two-col" style="margin-bottom: var(--space-lg);">
+        <div>
+          <p><strong>Об'єктом</strong> стратегічного управління виступає саме підприємство як відкрита господарська система, що функціонує в динамічному зовнішньому середовищі, а <strong>предметом</strong> — управлінські процеси та інструменти, які забезпечують досягнення стратегічних цілей. Оскільки неможливо заздалегідь продумати кожну деталь майбутнього, стратегія завжди поєднує <em>заплановану лінію поведінки</em> та <em>здатність реагувати на незаплановані зміни</em>.</p>
+          <p>Для узгодженості управлінських рішень у практиці виокремлюють три взаємопідпорядковані рівні стратегій:</p>
+          <ul>
+            <li><strong>Корпоративна (загальнофірмова) стратегія</strong> — визначає портфель напрямів діяльності: зростання, стабілізація чи скорочення (який бізнес продовжити, який припинити, а у який перейти).</li>
+            <li><strong>Бізнес-стратегія (конкурентна)</strong> — формується для окремих стратегічних одиниць бізнесу (СОБ) та визначає спосіб досягнення переваги на ринку (лідерство за витратами, диференціація чи фокусування).</li>
+            <li><strong>Функціональні стратегії</strong> — конкретизують дії підрозділів (маркетингова, фінансова, виробнича, кадрова, інноваційна), забезпечуючи розвиток професіоналізму та координацію ресурсів.</li>
+          </ul>
+        </div>
+
+        <aside class="aside-box">
+          <span class="aside-box-label">Методологічний акцент</span>
+          <h4>Чому етап реалізації є найскладнішим?</h4>
+          <p style="margin-bottom: var(--space-sm);">Розроблення стратегії дає лише задум, тоді як її виконання перетворює організацію на практиці. Згідно з класичним принципом Альфреда Чандлера, <strong>стратегія є первинною, а організаційна структура — вторинною</strong>.</p>
+          <p style="margin: 0;">Етап реалізації вимагає перерозподілу ресурсів, адаптації структури, мотивації персоналу та формування відповідної корпоративної культури для подолання опору змінам.</p>
+        </aside>
+      </div>
+
+      <!-- INTERACTIVE 8-STAGE CYCLE -->
+      <div class="figure-card">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-sm); margin-bottom: var(--space-md);">
+          <div>
+            <span class="dossier-meta">Інтерактивна схема 1.1</span>
+            <h3 style="margin: var(--space-xs) 0 0;">Логічний цикл процесу стратегічного управління</h3>
+          </div>
+          <span class="tag">Натисніть на етап для деталізації</span>
+        </div>
+
+        <div class="stage-pill-row" id="stage-pills">
+          <button type="button" class="stage-pill-btn active" onclick="selectStage(0)" id="stage-btn-0">1. Місія та бачення</button>
+          <button type="button" class="stage-pill-btn" onclick="selectStage(1)" id="stage-btn-1">2. Постановка цілей</button>
+          <button type="button" class="stage-pill-btn" onclick="selectStage(2)" id="stage-btn-2">3. Зовнішній аналіз</button>
+          <button type="button" class="stage-pill-btn" onclick="selectStage(3)" id="stage-btn-3">4. Внутрішній аналіз</button>
+          <button type="button" class="stage-pill-btn" onclick="selectStage(4)" id="stage-btn-4">5. Вибір стратегії</button>
+          <button type="button" class="stage-pill-btn" onclick="selectStage(5)" id="stage-btn-5">6. Реалізація</button>
+          <button type="button" class="stage-pill-btn" onclick="selectStage(6)" id="stage-btn-6">7. Контроль (KPI)</button>
+          <button type="button" class="stage-pill-btn" onclick="selectStage(7)" id="stage-btn-7">8. Коригування</button>
+        </div>
+
+        <div class="two-col">
+          <div class="svg-interactive-box">
+            <svg viewBox="0 0 540 360" width="100%" role="img" aria-label="Схема восьмиетапного циклу стратегічного управління" style="max-height: 360px;">
+              <defs>
+                <marker id="arrow-cycle" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--secondary)"></path>
+                </marker>
+              </defs>
+
+              <!-- Outer cycle ring -->
+              <circle cx="270" cy="180" r="126" fill="none" stroke="var(--outline-variant)" stroke-width="2" stroke-dasharray="5 4"></circle>
+
+              <!-- Center hub -->
+              <circle cx="270" cy="180" r="56" fill="var(--surface-container)" stroke="var(--outline)" stroke-width="1.5"></circle>
+              <text x="270" y="172" text-anchor="middle" font-family="var(--font-headline)" font-size="13" font-weight="600" fill="var(--on-surface)">Стратегічний</text>
+              <text x="270" y="190" text-anchor="middle" font-family="var(--font-headline)" font-size="13" font-weight="600" fill="var(--on-surface)">розвиток</text>
+              <text x="270" y="207" text-anchor="middle" font-family="var(--font-label)" font-size="10" fill="var(--secondary)">БЕЗПЕРЕРВНИЙ ЦИКЛ</text>
+
+              <!-- Directional connectors along circle -->
+              <path d="M 318 62 A 126 126 0 0 1 360 90" fill="none" stroke="var(--secondary)" stroke-width="1.5" marker-end="url(#arrow-cycle)"></path>
+              <path d="M 392 140 A 126 126 0 0 1 392 215" fill="none" stroke="var(--secondary)" stroke-width="1.5" marker-end="url(#arrow-cycle)"></path>
+              <path d="M 360 270 A 126 126 0 0 1 318 298" fill="none" stroke="var(--secondary)" stroke-width="1.5" marker-end="url(#arrow-cycle)"></path>
+              <path d="M 222 298 A 126 126 0 0 1 180 270" fill="none" stroke="var(--secondary)" stroke-width="1.5" marker-end="url(#arrow-cycle)"></path>
+              <path d="M 148 215 A 126 126 0 0 1 148 140" fill="none" stroke="var(--secondary)" stroke-width="1.5" marker-end="url(#arrow-cycle)"></path>
+              <path d="M 180 90 A 126 126 0 0 1 222 62" fill="none" stroke="var(--secondary)" stroke-width="1.5" marker-end="url(#arrow-cycle)"></path>
+
+              <!-- 8 Interactive Nodes -->
+              <g class="svg-node" id="svg-stage-0" onclick="selectStage(0)">
+                <rect x="205" y="24" width="130" height="40" rx="4" fill="var(--primary-container)" stroke="var(--outline)" stroke-width="1.5"></rect>
+                <text x="270" y="42" text-anchor="middle" font-family="var(--font-label)" font-size="10" font-weight="600" fill="var(--on-surface)">01 · ОРІЄНТИРИ</text>
+                <text x="270" y="56" text-anchor="middle" font-family="var(--font-body)" font-size="11.5" font-weight="600" fill="var(--on-surface)">Місія та бачення</text>
+              </g>
+
+              <g class="svg-node" id="svg-stage-1" onclick="selectStage(1)">
+                <rect x="342" y="72" width="136" height="40" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1.5"></rect>
+                <text x="410" y="90" text-anchor="middle" font-family="var(--font-label)" font-size="10" font-weight="600" fill="var(--secondary)">02 · ЦІЛЕПОКЛАДАННЯ</text>
+                <text x="410" y="104" text-anchor="middle" font-family="var(--font-body)" font-size="11.5" font-weight="600" fill="var(--on-surface)">Цілі (SMART)</text>
+              </g>
+
+              <g class="svg-node" id="svg-stage-2" onclick="selectStage(2)">
+                <rect x="380" y="160" width="144" height="40" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1.5"></rect>
+                <text x="452" y="178" text-anchor="middle" font-family="var(--font-label)" font-size="10" font-weight="600" fill="var(--secondary)">03 · ДІАГНОСТИКА</text>
+                <text x="452" y="192" text-anchor="middle" font-family="var(--font-body)" font-size="11.5" font-weight="600" fill="var(--on-surface)">Зовнішній аналіз</text>
+              </g>
+
+              <g class="svg-node" id="svg-stage-3" onclick="selectStage(3)">
+                <rect x="342" y="248" width="136" height="40" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1.5"></rect>
+                <text x="410" y="266" text-anchor="middle" font-family="var(--font-label)" font-size="10" font-weight="600" fill="var(--secondary)">04 · ПОТЕНЦІАЛ</text>
+                <text x="410" y="280" text-anchor="middle" font-family="var(--font-body)" font-size="11.5" font-weight="600" fill="var(--on-surface)">Внутрішній аналіз</text>
+              </g>
+
+              <g class="svg-node" id="svg-stage-4" onclick="selectStage(4)">
+                <rect x="205" y="296" width="130" height="40" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1.5"></rect>
+                <text x="270" y="314" text-anchor="middle" font-family="var(--font-label)" font-size="10" font-weight="600" fill="var(--secondary)">05 · РІШЕННЯ</text>
+                <text x="270" y="328" text-anchor="middle" font-family="var(--font-body)" font-size="11.5" font-weight="600" fill="var(--on-surface)">Вибір стратегії</text>
+              </g>
+
+              <g class="svg-node" id="svg-stage-5" onclick="selectStage(5)">
+                <rect x="62" y="248" width="136" height="40" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1.5"></rect>
+                <text x="130" y="266" text-anchor="middle" font-family="var(--font-label)" font-size="10" font-weight="600" fill="var(--secondary)">06 · ДІЯ</text>
+                <text x="130" y="280" text-anchor="middle" font-family="var(--font-body)" font-size="11.5" font-weight="600" fill="var(--on-surface)">Реалізація</text>
+              </g>
+
+              <g class="svg-node" id="svg-stage-6" onclick="selectStage(6)">
+                <rect x="16" y="160" width="144" height="40" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1.5"></rect>
+                <text x="88" y="178" text-anchor="middle" font-family="var(--font-label)" font-size="10" font-weight="600" fill="var(--secondary)">07 · ОЦІНЮВАННЯ</text>
+                <text x="88" y="192" text-anchor="middle" font-family="var(--font-body)" font-size="11.5" font-weight="600" fill="var(--on-surface)">Контроль (KPI)</text>
+              </g>
+
+              <g class="svg-node" id="svg-stage-7" onclick="selectStage(7)">
+                <rect x="62" y="72" width="136" height="40" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1.5"></rect>
+                <text x="130" y="90" text-anchor="middle" font-family="var(--font-label)" font-size="10" font-weight="600" fill="var(--secondary)">08 · АДАПТАЦІЯ</text>
+                <text x="130" y="104" text-anchor="middle" font-family="var(--font-body)" font-size="11.5" font-weight="600" fill="var(--on-surface)">Коригування</text>
+              </g>
+            </svg>
+            <div class="svg-caption">Примітка: у реальній практиці аналіз середовища може передувати постановці цілей, утворюючи зворотний зв'язок між етапами.</div>
+          </div>
+
+          <div class="aside-box" id="stage-detail-card" style="border-radius: var(--rounded-lg);">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <span class="index-num" id="stage-detail-num">ЕТАП 01 / 08</span>
+              <span class="tag" id="stage-detail-phase">Вихідний рівень</span>
+            </div>
+            <h4 id="stage-detail-title" style="font-family: var(--font-headline); font-size: 1.3rem; margin-bottom: var(--space-sm);">1. Формування місії та стратегічного бачення</h4>
+            <p id="stage-detail-summary" style="margin-bottom: var(--space-md);">Визначення сенсу існування організації, її суспільного призначення (місії) та образу бажаного майбутнього стану (бачення). Це створює ідентичність компанії та основу для всіх наступних управлінських рішень.</p>
+            <div style="margin-bottom: var(--space-md);">
+              <div class="field-label" style="margin-bottom: var(--space-xs);">Ключові інструменти та дії</div>
+              <p id="stage-detail-tools" style="margin: 0; font-size: 0.9375rem; color: var(--on-surface-variant);">Формулювання місії, бачення, кредо та девізу бренду; відкрите обговорення зі стейкхолдерами.</p>
+            </div>
+            <div style="margin-bottom: var(--space-md);">
+              <div class="field-label" style="margin-bottom: var(--space-xs);">Очікуваний результат етапу</div>
+              <p id="stage-detail-output" style="margin: 0; font-size: 0.9375rem; font-weight: 600; color: var(--secondary);">Зафіксований документ стратегічних орієнтирів, що об'єднує команду.</p>
+            </div>
+            <div style="display: flex; gap: var(--space-sm); flex-wrap: wrap;">
+              <button type="button" class="btn btn-secondary" onclick="prevStage()">← Попередній</button>
+              <button type="button" class="btn btn-primary" onclick="nextStage()">Наступний етап →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUESTION 2 -->
+    <section id="q2" class="reveal-block" aria-labelledby="q2-heading">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">Питання 02</span>
+          <span class="dossier-meta">Місія, бачення та дерево цілей · ~30 хв</span>
+        </div>
+        <button type="button" class="btn btn-study" id="btn-study-q2" aria-pressed="false" onclick="toggleStudied('q2')">
+          Позначити опрацьованим
+        </button>
+      </div>
+
+      <h2 id="q2-heading" class="section-title">Формування стратегічних орієнтирів: місія, бачення та побудова системи цілей</h2>
+      <p class="standfirst">Місія дає відповідь на запитання «навіщо існує компанія і яку цінність вона створює», а система цілей перетворює це бачення на вимірювані орієнтири для кожного підрозділу.</p>
+
+      <div class="card-grid" style="margin-bottom: var(--space-lg);">
+        <div class="figure-card">
+          <span class="index-num">01</span>
+          <h4 style="margin-top: var(--space-sm);">Сутність і складові місії</h4>
+          <p style="font-size: 0.9375rem; margin-bottom: var(--space-sm);">Місія — це найбільш загальні орієнтири зовнішнього спрямування, що описують:</p>
+          <ul style="font-size: 0.92rem; margin: 0;">
+            <li>продукти або послуги підприємства;</li>
+            <li>ринки дії та групи споживачів;</li>
+            <li>ключові виробничі й управлінські технології;</li>
+            <li>цінності та соціальну відповідальність бізнесу.</li>
+          </ul>
+        </div>
+
+        <div class="figure-card">
+          <span class="index-num">02</span>
+          <h4 style="margin-top: var(--space-sm);">Правила формулювання місії</h4>
+          <p style="font-size: 0.9375rem; margin-bottom: var(--space-sm);">Щоб місія об'єднувала колектив, дотримуються двох базових правил:</p>
+          <ul style="font-size: 0.92rem; margin: 0;">
+            <li><strong>Правило 1:</strong> забезпечити відкриту розробку та обговорення місії серед співробітників і зацікавлених сторін.</li>
+            <li><strong>Правило 2:</strong> встановити, оцінити та порівняти альтернативні варіанти формулювань перед затвердженням.</li>
+          </ul>
+        </div>
+
+        <div class="figure-card">
+          <span class="index-num">03</span>
+          <h4 style="margin-top: var(--space-sm);">Функції системи цілей</h4>
+          <p style="font-size: 0.9375rem; margin-bottom: var(--space-sm);">Впорядкована сукупність цілей виконує чотири ключові управлінські функції:</p>
+          <ul style="font-size: 0.92rem; margin: 0;">
+            <li><strong>Орієнтуюча</strong> — задає напрям розвитку;</li>
+            <li><strong>Координаційна</strong> — узгоджує дії підрозділів;</li>
+            <li><strong>Мотиваційна</strong> — формує спільне бачення;</li>
+            <li><strong>Контрольна</strong> — створює базу оцінки результатів.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- SMART & KOTLER -->
+      <div class="two-col-equal" style="margin-bottom: var(--space-lg);">
+        <div class="figure-card">
+          <span class="dossier-meta">Вимоги до постановки цілей</span>
+          <h3 style="margin-top: var(--space-xs);">Критерії SMART-цілепокладання</h3>
+          <div class="smart-grid">
+            <div class="smart-card">
+              <div class="smart-letter">S</div>
+              <h4>Конкретна</h4>
+              <p style="font-size: 0.85rem; margin: 0; color: var(--on-surface-variant);">Описує чіткий кінцевий результат, а не процес.</p>
+            </div>
+            <div class="smart-card">
+              <div class="smart-letter">M</div>
+              <h4>Вимірювана</h4>
+              <p style="font-size: 0.85rem; margin: 0; color: var(--on-surface-variant);">Має кількісні чи якісні індикатори виконання.</p>
+            </div>
+            <div class="smart-card">
+              <div class="smart-letter">A</div>
+              <h4>Досяжна</h4>
+              <p style="font-size: 0.85rem; margin: 0; color: var(--on-surface-variant);">Узгоджена з реальними ресурсами й потенціалом.</p>
+            </div>
+            <div class="smart-card">
+              <div class="smart-letter">R</div>
+              <h4>Релевантна</h4>
+              <p style="font-size: 0.85rem; margin: 0; color: var(--on-surface-variant);">Відповідає місії та генеральній меті бізнесу.</p>
+            </div>
+            <div class="smart-card">
+              <div class="smart-letter">T</div>
+              <h4>Обмежена в часі</h4>
+              <p style="font-size: 0.85rem; margin: 0; color: var(--on-surface-variant);">Містить конкретний термін (3–10 або 1–3 роки).</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="aside-box" style="border-radius: var(--rounded-lg);">
+          <span class="aside-box-label">Фактори впливу (за Ф. Котлером)</span>
+          <h3>Що визначає формулювання цілей підприємства?</h3>
+          <ol style="margin-bottom: var(--space-sm);">
+            <li><strong>Стан зовнішнього середовища</strong> (ринок, конкуренція, ризики).</li>
+            <li><strong>Наявні ресурси та компетенції</strong> підприємства.</li>
+            <li><strong>Історія підприємства</strong>, за час якої склалася його філософія.</li>
+            <li><strong>Стиль діяльності</strong> власників та топ-менеджерів.</li>
+            <li><strong>Специфічні особливості</strong> галузі та організаційної структури.</li>
+          </ol>
+          <p style="margin: 0; font-size: 0.92rem; color: var(--on-surface-variant);">У смисловому ланцюгу бренду місія поєднується з <em>кредо</em> (системою принципів) та <em>девізом</em> (лаконічним слоганом для ринку).</p>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE GOAL TREE -->
+      <div class="figure-card" style="margin-bottom: var(--space-lg);">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-sm); margin-bottom: var(--space-md);">
+          <div>
+            <span class="dossier-meta">Інтерактивна схема 2.1</span>
+            <h3 style="margin: var(--space-xs) 0 0;">Дерево стратегічних цілей підприємства</h3>
+          </div>
+          <span class="tag">Оберіть функціональну підсистему на схемі</span>
+        </div>
+
+        <p style="margin-bottom: var(--space-md); font-size: 0.9375rem;">При розгортанні генеральної мети в ієрархічну структуру діє принцип: <strong>реалізація підцілей кожного наступного рівня є необхідною й достатньою умовою досягнення цілей попереднього рівня</strong>, причому формулюються саме бажані результати, а не способи їх отримання.</p>
+
+        <div class="two-col">
+          <div class="svg-interactive-box">
+            <svg viewBox="0 0 560 350" width="100%" role="img" aria-label="Схема дерева стратегічних цілей підприємства" style="max-height: 350px;">
+              <!-- Level 1: General Goal -->
+              <rect x="130" y="14" width="300" height="48" rx="4" fill="var(--primary)" stroke="var(--outline)" stroke-width="1.5"></rect>
+              <text x="280" y="34" text-anchor="middle" font-family="var(--font-label)" font-size="10" font-weight="600" fill="var(--primary-container)">РІВЕНЬ 1 · ГЕНЕРАЛЬНА ЦІЛЬ</text>
+              <text x="280" y="51" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="600" fill="var(--on-primary)">Довгострокове зростання вартості та лідерство</text>
+
+              <!-- Connectors Level 1 to Level 2 -->
+              <path d="M 280 62 L 280 84 M 75 84 L 485 84 M 75 84 L 75 104 M 212 84 L 212 104 M 348 84 L 348 104 M 485 84 L 485 104" fill="none" stroke="var(--outline)" stroke-width="1.5"></path>
+
+              <!-- Level 2: Subsystems -->
+              <g class="svg-node" id="tree-node-prod" onclick="selectTreeBranch('prod')">
+                <rect x="18" y="104" width="114" height="46" rx="4" fill="var(--primary-container)" stroke="var(--outline)" stroke-width="1.5"></rect>
+                <text x="75" y="123" text-anchor="middle" font-family="var(--font-label)" font-size="9.5" font-weight="600" fill="var(--on-surface)">ПІДСИСТЕМА</text>
+                <text x="75" y="139" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--on-surface)">Виробництво</text>
+              </g>
+
+              <g class="svg-node" id="tree-node-mkt" onclick="selectTreeBranch('mkt')">
+                <rect x="155" y="104" width="114" height="46" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1.5"></rect>
+                <text x="212" y="123" text-anchor="middle" font-family="var(--font-label)" font-size="9.5" font-weight="600" fill="var(--secondary)">ПІДСИСТЕМА</text>
+                <text x="212" y="139" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--on-surface)">Маркетинг</text>
+              </g>
+
+              <g class="svg-node" id="tree-node-hr" onclick="selectTreeBranch('hr')">
+                <rect x="291" y="104" width="114" height="46" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1.5"></rect>
+                <text x="348" y="123" text-anchor="middle" font-family="var(--font-label)" font-size="9.5" font-weight="600" fill="var(--secondary)">ПІДСИСТЕМА</text>
+                <text x="348" y="139" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--on-surface)">Персонал</text>
+              </g>
+
+              <g class="svg-node" id="tree-node-fin" onclick="selectTreeBranch('fin')">
+                <rect x="428" y="104" width="114" height="46" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1.5"></rect>
+                <text x="485" y="123" text-anchor="middle" font-family="var(--font-label)" font-size="9.5" font-weight="600" fill="var(--secondary)">ПІДСИСТЕМА</text>
+                <text x="485" y="139" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--on-surface)">Фінанси</text>
+              </g>
+
+              <!-- Connectors Level 2 to Level 3 -->
+              <path d="M 280 158 L 280 182 M 145 182 L 415 182 M 145 182 L 145 198 M 415 182 L 415 198" fill="none" stroke="var(--outline-variant)" stroke-width="1.5"></path>
+              <line x1="75" y1="150" x2="75" y2="165" stroke="var(--outline-variant)" stroke-width="1.5"></line>
+              <line x1="212" y1="150" x2="212" y2="165" stroke="var(--outline-variant)" stroke-width="1.5"></line>
+              <line x1="348" y1="150" x2="348" y2="165" stroke="var(--outline-variant)" stroke-width="1.5"></line>
+              <line x1="485" y1="150" x2="485" y2="165" stroke="var(--outline-variant)" stroke-width="1.5"></line>
+              <line x1="75" y1="165" x2="485" y2="165" stroke="var(--outline-variant)" stroke-width="1.5"></line>
+
+              <!-- Level 3: Subgoals -->
+              <rect x="28" y="198" width="234" height="52" rx="4" fill="var(--surface-container)" stroke="var(--secondary)" stroke-width="1.5"></rect>
+              <text x="145" y="216" text-anchor="middle" font-family="var(--font-label)" font-size="9.5" font-weight="600" fill="var(--secondary)">РІВЕНЬ 3 · ПІДЦІЛЬ А</text>
+              <text x="145" y="236" text-anchor="middle" font-family="var(--font-body)" font-size="11.5" font-weight="600" fill="var(--on-surface)" id="svg-subgoal-a">Оптимізація технологій та якості</text>
+
+              <rect x="298" y="198" width="234" height="52" rx="4" fill="var(--surface-container)" stroke="var(--secondary)" stroke-width="1.5"></rect>
+              <text x="415" y="216" text-anchor="middle" font-family="var(--font-label)" font-size="9.5" font-weight="600" fill="var(--secondary)">РІВЕНЬ 3 · ПІДЦІЛЬ Б</text>
+              <text x="415" y="236" text-anchor="middle" font-family="var(--font-body)" font-size="11.5" font-weight="600" fill="var(--on-surface)" id="svg-subgoal-b">Зниження собівартості на 12%</text>
+
+              <!-- Connectors Level 3 to Level 4 -->
+              <line x1="145" y1="250" x2="145" y2="276" stroke="var(--outline-variant)" stroke-width="1.5"></line>
+              <line x1="415" y1="250" x2="415" y2="276" stroke="var(--outline-variant)" stroke-width="1.5"></line>
+
+              <!-- Level 4: Tasks -->
+              <rect x="28" y="276" width="234" height="52" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1.5"></rect>
+              <text x="145" y="294" text-anchor="middle" font-family="var(--font-label)" font-size="9.5" font-weight="600" fill="var(--on-surface-variant)">РІВЕНЬ 4 · ОПЕРАЦІЙНІ ЗАДАЧІ</text>
+              <text x="145" y="314" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface)" id="svg-task-a">Модернізація обладнання, контроль ISO</text>
+
+              <rect x="298" y="276" width="234" height="52" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1.5"></rect>
+              <text x="415" y="294" text-anchor="middle" font-family="var(--font-label)" font-size="9.5" font-weight="600" fill="var(--on-surface-variant)">РІВЕНЬ 4 · ОПЕРАЦІЙНІ ЗАДАЧІ</text>
+              <text x="415" y="314" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface)" id="svg-task-b">Зниження енергоємності та втрат сировини</text>
+            </svg>
+          </div>
+
+          <div class="aside-box" style="border-radius: var(--rounded-lg);">
+            <span class="aside-box-label">Декомпозиція за підсистемами</span>
+            <h4 id="tree-detail-title" style="font-family: var(--font-headline); font-size: 1.25rem; margin-bottom: var(--space-sm);">Підсистема «Виробництво»</h4>
+            <p id="tree-detail-desc" style="font-size: 0.9375rem; margin-bottom: var(--space-md);">Виробнича підсистема забезпечує технологічну конкурентоспроможність, якість продукту та ефективність використання потужностей.</p>
+            <div style="margin-bottom: var(--space-sm);">
+              <div class="field-label">Ключова ціль підсистеми</div>
+              <p id="tree-detail-keygoal" style="margin: var(--space-xs) 0 var(--space-sm); font-weight: 600; color: var(--secondary);">Забезпечити бездефектний випуск продукції за конкурентною собівартістю.</p>
+            </div>
+            <div>
+              <div class="field-label">Відповідні функціональні задачі</div>
+              <ul id="tree-detail-tasks" style="margin: var(--space-xs) 0 0; font-size: 0.92rem;">
+                <li>Вибір технології та оновлення виробничих ліній;</li>
+                <li>Управління запасами та логістикою трансформації;</li>
+                <li>Впровадження стандартів якості та контролю.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE MISSION CONSTRUCTOR -->
+      <div class="figure-card">
+        <span class="dossier-meta">Практикум студента · Форма 2.1</span>
+        <h3 style="margin: var(--space-xs) 0 var(--space-sm);">Конструктор формулювання місії підприємства</h3>
+        <p style="font-size: 0.9375rem; margin-bottom: var(--space-md);">Оберіть готовий профіль підприємства або змініть параметри нижче, щоб побачити, як поєднуються продукт, суспільна проблема, технологія та ринкові стандарти у структурованій місії.</p>
+
+        <div class="filter-row">
+          <button type="button" class="btn-chip active" onclick="loadMissionPreset('it', this)">ІТ-платформа</button>
+          <button type="button" class="btn-chip" onclick="loadMissionPreset('agro', this)">Агропереробка</button>
+          <button type="button" class="btn-chip" onclick="loadMissionPreset('eco', this)">Еко-виробництво</button>
+        </div>
+
+        <div class="form-grid">
+          <div class="field-group">
+            <label for="mission-name" class="field-label">Найменування підприємства</label>
+            <input type="text" id="mission-name" class="text-input" value="«Діджитал Флоу»" oninput="updateMissionText()">
+          </div>
+          <div class="field-group">
+            <label for="mission-problem" class="field-label">Економічна / соціальна проблема</label>
+            <input type="text" id="mission-problem" class="text-input" value="цифровізації та оптимізації витрат малого бізнесу" oninput="updateMissionText()">
+          </div>
+          <div class="field-group">
+            <label for="mission-product" class="field-label">Основні продукти чи послуги</label>
+            <input type="text" id="mission-product" class="text-input" value="хмарних ERP-рішень та аналітики даних" oninput="updateMissionText()">
+          </div>
+          <div class="field-group">
+            <label for="mission-standard" class="field-label">Вимоги якості та стандарт</label>
+            <input type="text" id="mission-standard" class="text-input" value="кібербезпеки, швидкодії та європейських стандартів сервісу" oninput="updateMissionText()">
+          </div>
+        </div>
+
+        <div class="field-label" style="margin-bottom: var(--space-xs);">Сформований проєкт місії:</div>
+        <div class="mission-output" id="mission-preview"></div>
+      </div>
+    </section>
+
+    <!-- QUESTION 3 -->
+    <section id="q3" class="reveal-block" aria-labelledby="q3-heading">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">Питання 03</span>
+          <span class="dossier-meta">Чинники та турбулентність середовища · ~30 хв</span>
+        </div>
+        <button type="button" class="btn btn-study" id="btn-study-q3" aria-pressed="false" onclick="toggleStudied('q3')">
+          Позначити опрацьованим
+        </button>
+      </div>
+
+      <h2 id="q3-heading" class="section-title">Особливості та чинники формування стратегії підприємства в мінливому середовищі</h2>
+      <p class="standfirst">Стратегія ніколи не буває лише планом на папері: чим вища нестабільність зовнішнього середовища, тим сильнішою стає її стохастична, творчо-адаптивна складова.</p>
+
+      <div class="card-grid" style="margin-bottom: var(--space-lg);">
+        <div class="figure-card">
+          <span class="index-num">ЧИННИК 01</span>
+          <h4 style="margin-top: var(--space-sm);">Зовнішня залежність і конкуренція</h4>
+          <p style="font-size: 0.92rem; margin: 0;">Згідно з моделлю п'яти сил М. Портера (суперництво в галузі, нові гравці, товари-замінники, влада постачальників і покупців), залежність від контрагентів обмежує свободу вибору стратегії. Підприємство шукає стратегічні зони господарювання (СЗГ) із захистом від надмірного тиску.</p>
+        </div>
+
+        <div class="figure-card">
+          <span class="index-num">ЧИННИК 02</span>
+          <h4 style="margin-top: var(--space-sm);">Ресурси та ключові компетенції</h4>
+          <p style="font-size: 0.92rem; margin: 0;">Стратегічний потенціал поєднує наявні ресурси та унікальні ключові компетенції — набір здібностей вирішувати складні завдання, нетипові для більшості конкурентів. Конкурентні переваги не є вічними й потребують постійного оновлення через динамічні здібності.</p>
+        </div>
+
+        <div class="figure-card">
+          <span class="index-num">ЧИННИК 03</span>
+          <h4 style="margin-top: var(--space-sm);">Фактор часу та стадія галузі</h4>
+          <p style="font-size: 0.92rem; margin: 0;">Нову стратегію найуспішніше реалізувати у «вікно можливостей» на відповідній стадії життєвого циклу галузі (становлення, зростання, зрілість чи спад). Запізнення з реакцією призводить до втрати ринкової позиції.</p>
+        </div>
+
+        <div class="figure-card">
+          <span class="index-num">ЧИННИК 04</span>
+          <h4 style="margin-top: var(--space-sm);">Організаційна культура та зміни</h4>
+          <p style="font-size: 0.92rem; margin: 0;">Низький рівень корпоративної культури є однією з головних причин провалу стратегії. Залежно від глибини розриву впроваджують помірні, радикальні зміни або докорінну реорганізацію, спираючись на мотивацію персоналу.</p>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE TURBULENCE & STRATEGIC GAP SIMULATOR -->
+      <div class="figure-card" style="margin-bottom: var(--space-lg);">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-sm); margin-bottom: var(--space-md);">
+          <div>
+            <span class="dossier-meta">Інтерактивна модель 3.1</span>
+            <h3 style="margin: var(--space-xs) 0 0;">Рівень нестабільності середовища та стратегічна прогалина</h3>
+          </div>
+          <span class="tag" id="turb-badge">Динамічне середовище (2,5 бала)</span>
+        </div>
+
+        <p style="font-size: 0.9375rem; margin-bottom: var(--space-md);"><strong>Стратегічна прогалина</strong> — це інтервал між можливостями, зумовленими наявними тенденціями зростання підприємства, та бажаними стратегічними орієнтирами. Пересувайте регулятор рівня нестабільності середовища (за шкалою 1,0–5,0 бала), щоб дослідити, як змінюється система управління та співвідношення планової й адаптивної складових стратегії.</p>
+
+        <div class="slider-row">
+          <div class="slider-control">
+            <label for="slider-turbulence" class="field-label">Рівень нестабільності зовнішнього середовища (бали за І. Ансоффом)</label>
+            <input type="range" id="slider-turbulence" min="1.0" max="5.0" step="0.1" value="2.5" oninput="syncTurbulenceFromSlider(this.value)">
+          </div>
+          <div class="field-group">
+            <label for="input-turbulence" class="field-label">Значення</label>
+            <input type="number" id="input-turbulence" class="num-input-box" min="1.0" max="5.0" step="0.1" value="2.5" oninput="syncTurbulenceFromNumber(this.value)">
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="svg-interactive-box" style="min-height: 300px;">
+            <svg viewBox="0 0 500 260" width="100%" role="img" aria-label="Графік стратегічної прогалини та впливу турбулентності" style="max-height: 260px;">
+              <!-- Gridlines -->
+              <line x1="50" y1="220" x2="470" y2="220" stroke="var(--outline)" stroke-width="1.5"></line>
+              <line x1="50" y1="30" x2="50" y2="220" stroke="var(--outline)" stroke-width="1.5"></line>
+              <line x1="50" y1="155" x2="470" y2="155" stroke="var(--outline-variant)" stroke-width="1" stroke-dasharray="4 4"></line>
+              <line x1="50" y1="90" x2="470" y2="90" stroke="var(--outline-variant)" stroke-width="1" stroke-dasharray="4 4"></line>
+
+              <!-- Axes labels -->
+              <text x="260" y="246" text-anchor="middle" font-family="var(--font-label)" font-size="10" fill="var(--on-surface-variant)">ЧАС (СТРАТЕГІЧНИЙ ГОРИЗОНТ 3–10 РОКІВ)</text>
+              <text x="18" y="125" text-anchor="middle" transform="rotate(-90 18 125)" font-family="var(--font-label)" font-size="10" fill="var(--on-surface-variant)">ПОТЕНЦІАЛ / РЕЗУЛЬТАТ</text>
+
+              <!-- Desired trajectory (upper) -->
+              <path id="svg-gap-desired" d="M 50 190 Q 250 130 455 48" fill="none" stroke="var(--data-1)" stroke-width="3"></path>
+
+              <!-- Current extrapolation trajectory (lower) -->
+              <path id="svg-gap-current" d="M 50 190 Q 250 175 455 152" fill="none" stroke="var(--data-4)" stroke-width="2.5" stroke-dasharray="6 4"></path>
+
+              <!-- Strategic Gap shaded polygon -->
+              <path id="svg-gap-area" d="M 50 190 Q 250 130 455 48 L 455 152 Q 250 175 50 190 Z" fill="var(--primary-container)" opacity="0.28"></path>
+
+              <!-- Gap bracket -->
+              <line id="svg-gap-line" x1="455" y1="48" x2="455" y2="152" stroke="var(--tertiary)" stroke-width="2"></line>
+              <circle id="svg-dot-desired" cx="455" cy="48" r="4.5" fill="var(--data-1)"></circle>
+              <circle id="svg-dot-current" cx="455" cy="152" r="4.5" fill="var(--data-4)"></circle>
+
+              <!-- Direct Labels -->
+              <text x="290" y="64" font-family="var(--font-body)" font-size="11" font-weight="600" fill="var(--data-1)">Бажані стратегічні орієнтири</text>
+              <text id="svg-label-current" x="275" y="184" font-family="var(--font-body)" font-size="11" font-weight="600" fill="var(--data-4)">Інерційна тенденція (екстраполяція)</text>
+              <text id="svg-label-gap" x="348" y="110" font-family="var(--font-label)" font-size="10.5" font-weight="600" fill="var(--tertiary)">СТРАТЕГІЧНА ПРОГАЛИНА</text>
+            </svg>
+          </div>
+
+          <div class="aside-box" style="border-radius: var(--rounded-lg);">
+            <span class="aside-box-label">Рекомендована система управління</span>
+            <h4 id="turb-system-title" style="font-family: var(--font-headline); font-size: 1.25rem; margin-bottom: var(--space-xs);">Управління на основі передбачення змін</h4>
+            <p id="turb-system-desc" style="font-size: 0.9375rem; margin-bottom: var(--space-md);">Доцільне при рівні нестабільності 2,0–3,0 бали. Спирається на аналіз зовнішнього середовища для прогнозування змін, розробку альтернативних стратегій та формування «стратегічного набору».</p>
+
+            <div class="field-label">Баланс складових стратегії</div>
+            <div class="ratio-bar" aria-hidden="true">
+              <div class="ratio-det" id="turb-bar-det" style="width: 55%;"></div>
+              <div class="ratio-stoch" id="turb-bar-stoch" style="width: 45%;"></div>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-family: var(--font-label); font-size: 0.78rem; margin-bottom: var(--space-md);">
+              <span id="turb-det-text" style="color: var(--data-1); font-weight: 600;">Детермінована (план): 55%</span>
+              <span id="turb-stoch-text" style="color: var(--tertiary); font-weight: 600;">Стохастична (адаптація): 45%</span>
+            </div>
+
+            <div class="field-label">Характер управлінських рішень</div>
+            <p id="turb-decisions" style="margin: var(--space-xs) 0 0; font-size: 0.92rem;">Альтернативні стратегічні плани, портфельний аналіз, регулярний моніторинг галузевих зсувів.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="aside-box">
+        <span class="aside-box-label">Український контекст та слабкі сигнали</span>
+        <p style="margin: 0;">В умовах високої турбулентності (зокрема воєнних ризиків та поствоєнного відновлення України) класичне довгострокове планування втрачає ефективність. Підприємства змушені впроваджувати <strong>управління за слабкими сигналами</strong> — постійне сканування горизонту для раннього виявлення загроз і можливостей, сценарне планування та гнучке антикризове реагування ще до того, як слабкі сигнали перетворяться на жорсткі обмеження.</p>
+      </div>
+    </section>
+
+    <!-- QUESTION 4 -->
+    <section id="q4" class="reveal-block" aria-labelledby="q4-heading">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">Питання 04</span>
+          <span class="dossier-meta">Школи стратегічного менеджменту · ~30 хв</span>
+        </div>
+        <button type="button" class="btn btn-study" id="btn-study-q4" aria-pressed="false" onclick="toggleStudied('q4')">
+          Позначити опрацьованим
+        </button>
+      </div>
+
+      <h2 id="q4-heading" class="section-title">Альтернативні підходи шкіл стратегічного менеджменту до формування стратегії (за Г. Мінцбергом)</h2>
+      <p class="standfirst">Генрі Мінцберг систематизував усе різноманіття теорій стратегування в 10 шкіл, довівши, що в реальній практиці раціональне планування поєднується з інтуїцією, навчанням, владою та культурою.</p>
+
+      <!-- TABLE 1: PRESCRIPTIVE VS DESCRIPTIVE (Таблиця 3.3) -->
+      <h3>Порівняльна характеристика прескриптивного та дескриптивного підходів</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Критерій порівняння</th>
+              <th>Прескриптивні (нормативні) школи</th>
+              <th>Дескриптивні (описові) школи</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Головний фокус</strong></td>
+              <td>Як стратегія <em>повинна</em> формуватися в ідеалі</td>
+              <td>Як стратегія <em>реально</em> виникає і розвивається на практиці</td>
+            </tr>
+            <tr>
+              <td><strong>Характер процесу</strong></td>
+              <td>Раціональний, логічний, формалізований</td>
+              <td>Реалістичний, поведінковий, ситуаційний</td>
+            </tr>
+            <tr>
+              <td><strong>Механізм формування</strong></td>
+              <td>Плановий (послідовне виконання регламентованих етапів)</td>
+              <td>Еволюційний («учитися згодом», імпровізація, адаптація)</td>
+            </tr>
+            <tr>
+              <td><strong>Роль керівника</strong></td>
+              <td>Стратег-аналітик, проєктант моделі</td>
+              <td>Лідер-візіонер або учасник колективного процесу</td>
+            </tr>
+            <tr>
+              <td><strong>Гнучкість у змінах</strong></td>
+              <td>Обмежена (складно змінювати затверджений план)</td>
+              <td>Висока (постійне пристосування до нових сигналів)</td>
+            </tr>
+            <tr>
+              <td><strong>Склад шкіл (за Мінцбергом)</strong></td>
+              <td>3 школи: Дизайну, Планування, Позиціонування</td>
+              <td>6 шкіл: Підприємницька, Когнітивна, Навчання, Влади, Культури, Зовнішнього середовища</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- INTERACTIVE TABLE 2: ALL 10 SCHOOLS (Таблиця 3.2) -->
+      <div style="margin-top: var(--space-xl);">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-sm);">
+          <div>
+            <span class="dossier-meta">Інтерактивний реєстр · Таблиця 3.2</span>
+            <h3 style="margin: var(--space-xs) 0 0;">Десять шкіл стратегічного менеджменту (за Г. Мінцбергом)</h3>
+          </div>
+          <span class="dossier-meta" id="schools-count-label">Показано: 10 із 10 шкіл</span>
+        </div>
+
+        <div class="filter-row" role="group" aria-label="Фільтр шкіл за типом підходу">
+          <button type="button" class="btn-chip active" onclick="filterSchools('all', this)">Усі 10 шкіл</button>
+          <button type="button" class="btn-chip" onclick="filterSchools('prescriptive', this)">Прескриптивні (3)</button>
+          <button type="button" class="btn-chip" onclick="filterSchools('descriptive', this)">Дескриптивні (6)</button>
+          <button type="button" class="btn-chip" onclick="filterSchools('integrative', this)">Інтегративна (1)</button>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>№</th>
+                <th>Назва школи</th>
+                <th>Підхід</th>
+                <th>Ключові автори / фокус</th>
+                <th>Зміст процесу формування стратегії</th>
+              </tr>
+            </thead>
+            <tbody id="schools-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="aside-box">
+        <span class="aside-box-label">Практичний висновок по школах</span>
+        <p style="margin: 0;">Жодна зі шкіл не є універсальною окремо. У сучасній практиці підприємства застосовують <strong>комбінований підхід</strong> (ідея школи конфігурації): поєднують інструменти прескриптивних шкіл (SWOT, стратегічне планування, аналіз галузі Портера) з гнучкістю школи навчання, лідерським баченням школи підприємництва та залученням команди через школу культури.</p>
+      </div>
+    </section>
+
+    <!-- SUMMARY & SOURCES -->
+    <section id="summary" class="reveal-block" aria-labelledby="summary-heading">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">Висновки</span>
+          <span class="dossier-meta">Синтез матеріалу теми 2.1</span>
+        </div>
+      </div>
+
+      <h2 id="summary-heading" class="section-title">Ключові висновки теми для закріплення матеріалу</h2>
+
+      <div class="card-grid" style="margin-bottom: var(--space-xl);">
+        <div class="figure-card">
+          <span class="index-num">ВИСНОВОК 01</span>
+          <h4 style="margin-top: var(--space-sm);">Циклічність та ієрархія</h4>
+          <p style="font-size: 0.92rem; margin: 0;">Стратегічне управління функціонує як безперервний цикл (аналіз → цілепокладання → вибір → реалізація → контроль → коригування), де корпоративна, бізнес- та функціональні стратегії узгоджені між собою.</p>
+        </div>
+        <div class="figure-card">
+          <span class="index-num">ВИСНОВОК 02</span>
+          <h4 style="margin-top: var(--space-sm);">Від місії до дерева цілей</h4>
+          <p style="font-size: 0.92rem; margin: 0;">Місія пояснює суспільну цінність компанії, а SMART-декомпозиція генеральної мети в дерево цілей перетворює стратегічне бачення на вимірювані завдання для кожної функціональної підсистеми.</p>
+        </div>
+        <div class="figure-card">
+          <span class="index-num">ВИСНОВОК 03</span>
+          <h4 style="margin-top: var(--space-sm);">Адаптація до турбулентності</h4>
+          <p style="font-size: 0.92rem; margin: 0;">Зростання нестабільності середовища змушує переходити від екстраполяції до управління за слабкими сигналами, скорочення стратегічної прогалини через сценарії, культуру та ключові компетенції.</p>
+        </div>
+        <div class="figure-card">
+          <span class="index-num">ВИСНОВОК 04</span>
+          <h4 style="margin-top: var(--space-sm);">Багатовимірність шкіл</h4>
+          <p style="font-size: 0.92rem; margin: 0;">10 шкіл Г. Мінцберга доводять: ефективна стратегія народжується на перетині аналітичного планування (прескриптивні школи) та живого організаційного навчання й трансформації (дескриптивні й конфігураційна школи).</p>
+        </div>
+      </div>
+
+      <div class="aside-box">
+        <span class="aside-box-label">Рекомендована навчальна література</span>
+        <ul style="margin: 0; font-size: 0.92rem;">
+          <li>Тарасенко С. І. <em>Стратегічне управління: конспект лекцій</em>. — 2026.</li>
+          <li>Ковальчук К. Ф. та ін. <em>Стратегічне управління: навчальний посібник</em>. — 2018.</li>
+          <li>Смірнова К. В. <em>Стратегічний менеджмент: методичні вказівки до практичних занять</em>. — 2017.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SELF-CHECK & QUIZ -->
+    <section id="selfcheck" class="reveal-block" aria-labelledby="selfcheck-heading">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">Самоконтроль</span>
+          <span class="dossier-meta">Тестування та контрольні запитання</span>
+        </div>
+        <button type="button" class="btn btn-secondary" id="btn-reset-quiz" onclick="resetQuiz(this)">
+          Скинути результати тесту
+        </button>
+      </div>
+
+      <h2 id="selfcheck-heading" class="section-title">Блок самоконтролю для студентів</h2>
+      <p class="standfirst">Перевірте рівень засвоєння теми 2.1 за допомогою інтерактивного тесту (10 запитань із миттєвим поясненням) та орієнтирів до семінарських питань.</p>
+
+      <!-- QUIZ SCOREBOARD -->
+      <div class="figure-card" style="margin-bottom: var(--space-lg); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-md);">
+        <div>
+          <div class="label">Поточний результат тестування</div>
+          <div class="value" id="quiz-score-display">0 / 10</div>
+        </div>
+        <div style="flex: 1 1 260px; max-width: 440px;">
+          <div id="quiz-status-text" style="font-size: 0.9375rem; font-weight: 600; color: var(--secondary); margin-bottom: var(--space-xs);">Оберіть варіанти відповідей у картках нижче.</div>
+          <div class="progress-track">
+            <div class="progress-fill" id="quiz-progress-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="quiz-container"></div>
+
+      <!-- SEMINAR DISCUSSION QUESTIONS -->
+      <div style="margin-top: var(--space-xl);">
+        <span class="dossier-meta">Підготовка до семінарського заняття</span>
+        <h3 style="margin-top: var(--space-xs); margin-bottom: var(--space-md);">Контрольні питання для самоопрацювання</h3>
+
+        <details class="seminar-item">
+          <summary>
+            <span>1. Розкрийте логічний взаємозв'язок між корпоративною, бізнес- та функціональними стратегіями підприємства.</span>
+            <span class="index-num">ПОКАЗАТИ ОРІЄНТИР</span>
+          </summary>
+          <div class="seminar-answer">
+            Корпоративна стратегія задає загальний напрям портфеля бізнесів (зростання, стабілізація, скорочення); бізнес-стратегія визначає спосіб перемоги в конкурентній боротьбі для кожної СОБ (витрати, диференціація, фокусування); функціональні стратегії (маркетинг, фінанси, виробництво, НДДКР, кадри) деталізують ресурсне й операційне забезпечення рішень вищих рівнів.
+          </div>
+        </details>
+
+        <details class="seminar-item">
+          <summary>
+            <span>2. Яка роль місії, кредо та девізу у формуванні системи стратегічних орієнтирів підприємства?</span>
+            <span class="index-num">ПОКАЗАТИ ОРІЄНТИР</span>
+          </summary>
+          <div class="seminar-answer">
+            Місія формулює призначення компанії та цінність, яку вона створює для споживачів і суспільства, виступаючи першим кроком перед визначенням довгострокових цілей. Кредо фіксує ціннісні принципи діяльності, а девіз — коротке гасло зовнішньої комунікації. Разом вони утворюють смисловий ланцюг бренду.
+          </div>
+        </details>
+
+        <details class="seminar-item">
+          <summary>
+            <span>3. Яких вимог та правил слід дотримуватися під час побудови дерева стратегічних цілей?</span>
+            <span class="index-num">ПОКАЗАТИ ОРІЄНТИР</span>
+          </summary>
+          <div class="seminar-answer">
+            Генеральна ціль має описувати кінцевий результат (а не спосіб його досягнення); кожна ціль має відповідати критеріям SMART; підцілі нижчого рівня повинні бути необхідною й достатньою умовою виконання цілей вищого рівня; обов'язково враховуються 5 факторів Котлера та інтереси стейкхолдерів.
+          </div>
+        </details>
+
+        <details class="seminar-item">
+          <summary>
+            <span>4. Чому в умовах високої турбулентності підприємства переходять від екстраполяції до управління за слабкими сигналами?</span>
+            <span class="index-num">ПОКАЗАТИ ОРІЄНТИР</span>
+          </summary>
+          <div class="seminar-answer">
+            Екстраполяція працює лише тоді, коли майбутнє є прогнозованим продовженням минулого (слабка нестабільність). За турбулентності вище 3 балів зміни відбуваються нелінійно та раптово, тому раннє сканування горизонту і реакція на слабкі сигнали дозволяють діяти превентивно, а не адаптуватися із запізненням.
+          </div>
+        </details>
+
+        <details class="seminar-item">
+          <summary>
+            <span>5. Як пов'язані поняття «стратегічна прогалина» та «стратегічний набір» підприємства?</span>
+            <span class="index-num">ПОКАЗАТИ ОРІЄНТИР</span>
+          </summary>
+          <div class="seminar-answer">
+            Стратегічна прогалина — це розрив між інерційними можливостями розвитку та бажаними стратегічними орієнтирами. Щоб звузити чи закрити цю прогалину в умовах невизначеності, формується «стратегічний набір» — узгоджена система альтернативних стратегій для різних організаційних рівнів.
+          </div>
+        </details>
+
+        <details class="seminar-item">
+          <summary>
+            <span>6. У чому полягає принципова відмінність між прескриптивними та дескриптивними школами стратегії за Г. Мінцбергом?</span>
+            <span class="index-num">ПОКАЗАТИ ОРІЄНТИР</span>
+          </summary>
+          <div class="seminar-answer">
+            Прескриптивні школи (дизайну, планування, позиціонування) зосереджені на раціональному проєктуванні ідеальної стратегії, тоді як дескриптивні (підприємницька, когнітивна, навчання, влади, культури, середовища) описують реальні поведінкові, інтуїтивні й еволюційні процеси виникнення стратегії. Школа конфігурації об'єднує обидва табори через концепцію трансформації.
+          </div>
+        </details>
+      </div>
+    </section>
+
+  </div>
+
+  <api-shim></api-shim>
+
+  <script>
+    // --- DATA MODELS (Backtick literals throughout) ---
+    const STAGES_DATA = [
+      {
+        num: `ЕТАП 01 / 08`,
+        phase: `Вихідний рівень`,
+        title: `1. Формування місії та стратегічного бачення`,
+        summary: `Визначення сенсу існування організації, її суспільного призначення (місії) та образу бажаного майбутнього стану (бачення). Це створює ідентичність компанії та основу для всіх наступних управлінських рішень.`,
+        tools: `Формулювання місії, бачення, кредо та девізу бренду; відкрите обговорення зі стейкхолдерами.`,
+        output: `Зафіксований документ стратегічних орієнтирів, що об'єднує команду.`
+      },
+      {
+        num: `ЕТАП 02 / 08`,
+        phase: `Цілепокладання`,
+        title: `2. Постановка системи стратегічних цілей`,
+        summary: `Визначення довгострокових (3–10 років) і середньострокових орієнтирів розвитку. Цілі будуються у вигляді ієрархічного дерева та мають відповідати критеріям SMART.`,
+        tools: `Дерево цілей, SMART-критерії, узгодження інтересів власників, персоналу й клієнтів.`,
+        output: `Декомпозована система вимірюваних показників для кожного рівня управління.`
+      },
+      {
+        num: `ЕТАП 03 / 08`,
+        phase: `Стратегічний аналіз`,
+        title: `3. Аналіз зовнішнього середовища`,
+        summary: `Систематичне дослідження чинників макросередовища та галузевого конкурентного оточення для завчасного виявлення ринкових можливостей і зовнішніх загроз.`,
+        tools: `PEST-аналіз (політичні, економічні, соціальні, технологічні чинники), модель 5 сил М. Портера, аналіз життєвого циклу галузі.`,
+        output: `Матриця зовнішніх можливостей і загроз (O та T для SWOT-аналізу).`
+      },
+      {
+        num: `ЕТАП 04 / 08`,
+        phase: `Стратегічний аналіз`,
+        title: `4. Аналіз внутрішнього середовища`,
+        summary: `Оцінювання ресурсного потенціалу, ключових компетенцій, бізнес-процесів (ланцюжка цінності), організаційної структури та корпоративної культури підприємства.`,
+        tools: `Функціональний аудит (маркетинг, фінанси, виробництво, персонал), аналіз ланцюжка цінності, ідентифікація ключових компетенцій.`,
+        output: `Профіль сильних і слабких сторін організації (S та W для SWOT-аналізу).`
+      },
+      {
+        num: `ЕТАП 05 / 08`,
+        phase: `Вибір стратегії`,
+        title: `5. Розроблення альтернатив і вибір стратегії`,
+        summary: `Формування «стратегічного набору» — альтернативних варіантів на корпоративному, конкурентному та функціональному рівнях — і вибір оптимальної стратегії, що закриває стратегічну прогалину.`,
+        tools: `Портфельний аналіз (матриця БКГ), сценарне планування, кількісне прогнозування, оцінка ризиків та узгодження з ресурсами.`,
+        output: `Затверджений стратегічний план та обрана конкурентна позиція.`
+      },
+      {
+        num: `ЕТАП 06 / 08`,
+        phase: `Виконання`,
+        title: `6. Реалізація обраної стратегії`,
+        summary: `Найскладніший етап практичного впровадження стратегії через реальні організаційні зміни: приведення структури у відповідність до стратегії, розподіл бюджету та залучення людей.`,
+        tools: `Перерозподіл ресурсів, реструктуризація, операційні програми й проєкти, мотивація персоналу та розвиток культури.`,
+        output: `Функціонуючі бізнес-процеси та виконання стратегічних програм.`
+      },
+      {
+        num: `ЕТАП 07 / 08`,
+        phase: `Моніторинг`,
+        title: `7. Контроль та оцінювання результатів`,
+        summary: `Постійний моніторинг виконання стратегічних планів, перевірка відповідності фактичних результатів запланованим орієнтирам і аналіз причин виявлених відхилень.`,
+        tools: `Система ключових показників ефективності (KPI), стратегічні карти, аудит ефективності використання ресурсів.`,
+        output: `Аналітичний звіт про ступінь досягнення цілей та виявлені відхилення.`
+      },
+      {
+        num: `ЕТАП 08 / 08`,
+        phase: `Адаптація`,
+        title: `8. Стратегічне коригування та зміни`,
+        summary: `У разі суттєвих відхилень або несподіваних змін у зовнішньому середовищі стратегія та навіть цілі підприємства переглядаються й адаптуються, запускаючи новий виток циклу.`,
+        tools: `Антикризові заходи, перерозподіл ресурсів, уточнення планів, управління помірними чи радикальними змінами.`,
+        output: `Оновлена траєкторія розвитку, що підтримує життєстійкість підприємства.`
+      }
+    ];
+
+    const TREE_BRANCHES = {
+      prod: {
+        title: `Підсистема «Виробництво»`,
+        desc: `Виробнича підсистема забезпечує технологічну конкурентоспроможність, якість продукту та ефективність використання потужностей.`,
+        keyGoal: `Забезпечити бездефектний випуск продукції за конкурентною собівартістю.`,
+        subA: `Оптимізація технологій та якості`,
+        subB: `Зниження собівартості на 12%`,
+        taskA: `Модернізація обладнання, контроль ISO`,
+        taskB: `Зниження енергоємності та втрат сировини`,
+        tasks: [
+          `Вибір технології трансформації та оновлення виробничих ліній;`,
+          `Управління товарно-матеріальними запасами та розміщенням процесів;`,
+          `Впровадження стандартів контролю якості та сертифікації.`
+        ]
+      },
+      mkt: {
+        title: `Підсистема «Маркетинг»`,
+        desc: `Маркетингова підсистема спрямована на пристосування діяльності підприємства до ринкових умов, розширення збуту та задоволення потреб клієнтів.`,
+        keyGoal: `Збільшити частку цільового ринку та лояльність споживачів.`,
+        subA: `Вихід на нові сегменти ринку`,
+        subB: `Підвищення впізнаваності бренду`,
+        taskA: `Оцінка попиту, адаптація асортименту`,
+        taskB: `Розвиток збутової мережі та сервісу`,
+        tasks: [
+          `Дослідження споживачів та сегментація стратегічних зон господарювання;`,
+          `Формування цінової політики та просування товарів;`,
+          `Розвиток каналів збуту та післяпродажного обслуговування.`
+        ]
+      },
+      hr: {
+        title: `Підсистема «Персонал»`,
+        desc: `Кадрова підсистема формує людський потенціал, ключові компетенції та організаційну культуру, здатну реалізувати стратегічні зміни.`,
+        keyGoal: `Сформувати висококваліфіковану та вмотивовану команду під стратегічні завдання.`,
+        subA: `Розвиток ключових компетенцій`,
+        subB: `Підвищення продуктивності праці`,
+        taskA: `Навчання, перекваліфікація фахівців`,
+        taskB: `Узгодження системи мотивації з KPI`,
+        tasks: [
+          `Оптимізація чисельності та професійно-кваліфікаційної структури;`,
+          `Розвиток системи добору, підготовки й перепідготовки кадрів;`,
+          `Зміцнення корпоративної культури для зниження опору змінам.`
+        ]
+      },
+      fin: {
+        title: `Підсистема «Фінанси»`,
+        desc: `Фінансова підсистема відповідає за залучення ресурсів, інвестиційну привабливість, ліквідність та фінансову стійкість у довгостроковій перспективі.`,
+        keyGoal: `Забезпечити фінансування стратегії розвитку та зростання рентабельності капіталу.`,
+        subA: `Оптимізація структури капіталу`,
+        subB: `Зростання рентабельності інвестицій`,
+        taskA: `Бюджетування стратегічних проєктів`,
+        taskB: `Контроль грошових потоків і ризиків`,
+        tasks: [
+          `Балансування власних (активних) та позикових фінансових ресурсів;`,
+          `Оцінювання інвестиційної ефективності стратегічних програм;`,
+          `Забезпечення фінансової стійкості в умовах ринкових коливань.`
+        ]
+      }
+    };
+
+    const MISSION_PRESETS = {
+      it: {
+        name: `«Діджитал Флоу»`,
+        problem: `цифровізації та оптимізації витрат малого бізнесу`,
+        product: `хмарних ERP-рішень та аналітики даних`,
+        standard: `кібербезпеки, швидкодії та європейських стандартів сервісу`
+      },
+      agro: {
+        name: `«Поділля Агро»`,
+        problem: `продовольчої безпеки та розвитку регіонального фермерства`,
+        product: `високоякісної органічної зернової та переробленої продукції`,
+        standard: `екологічної сертифікації та міжнародної конкурентоспроможності`
+      },
+      eco: {
+        name: `«ЕкоПак Інновації»`,
+        problem: `зменшення пластикових відходів у торговельних мережах`,
+        product: `біорозкладного паковання з вторинної рослинної сировини`,
+        standard: `циркулярної економіки, міцності та безпеки для довкілля`
+      }
+    };
+
+    const SCHOOLS_DATA = [
+      {
+        num: 1,
+        name: `Школа дизайну`,
+        type: `prescriptive`,
+        typeLabel: `Прескриптивна`,
+        authors: `К. Ендрюс`,
+        content: `Стратегія як результат свідомого узгодження внутрішніх можливостей та зовнішнього середовища (модель SWOT). Простий, логічний процес: «відповідність організації середовищу».`
+      },
+      {
+        num: 2,
+        name: `Школа планування`,
+        type: `prescriptive`,
+        typeLabel: `Прескриптивна`,
+        authors: `І. Ансофф`,
+        content: `Формалізований процес із чіткими етапами, процедурами, бюджетами та графіками. Провідну роль відіграє штаб стратегічного планування та деталізовані плани.`
+      },
+      {
+        num: 3,
+        name: `Школа позиціонування`,
+        type: `prescriptive`,
+        typeLabel: `Прескриптивна`,
+        authors: `М. Портер`,
+        content: `Стратегія зводиться до вибору обмеженої кількості вигідних ринкових позицій у галузі. Аналітичний відбір на основі конкурентних сил (матриця БКГ, модель 5 сил, ланцюжок цінності).`
+      },
+      {
+        num: 4,
+        name: `Школа підприємництва`,
+        type: `descriptive`,
+        typeLabel: `Дескриптивна`,
+        authors: `П. Друкер, Й. Шумпетер`,
+        content: `Стратегія існує у свідомості керівника-підприємця у вигляді перспективи та бачення. Вибір базується на інтуїції, особистому досвіді та підприємницькому таланті.`
+      },
+      {
+        num: 5,
+        name: `Когнітивна школа`,
+        type: `descriptive`,
+        typeLabel: `Дескриптивна`,
+        authors: `Г. Саймон, Г. Мінцберг`,
+        content: `Розробка стратегії як ментальний процес пізнання. Досліджує, як індивідуальний та колективний розум обробляє інформацію, будує ментальні карти та формує рішення.`
+      },
+      {
+        num: 6,
+        name: `Школа навчання`,
+        type: `descriptive`,
+        typeLabel: `Дескриптивна`,
+        authors: `Ч. Ліндблом, Дж. Квінн`,
+        content: `Формування стратегії як безперервний розвиваючий процес: «учитися згодом». Заперечує жорсткий статичний план у складному динамічному світі; стратегія виникає через експерименти.`
+      },
+      {
+        num: 7,
+        name: `Школа влади (політична)`,
+        type: `descriptive`,
+        typeLabel: `Дескриптивна`,
+        authors: `Г. Аллісон, Дж. Пфеффер`,
+        content: `Стратегія формується як результат переговорів, компромісів, коаліцій та боротьби за вплив між внутрішніми підрозділами й зовнішніми групами інтересів.`
+      },
+      {
+        num: 8,
+        name: `Школа культури`,
+        type: `descriptive`,
+        typeLabel: `Дескриптивна`,
+        authors: `Е. Шейн, Р. Норманн`,
+        content: `Стратегія як колективний процес, укорінений у спільних переконаннях, цінностях і традиціях співробітників компанії. Культура визначає як можливості, так і межі стратегічних змін.`
+      },
+      {
+        num: 9,
+        name: `Школа зовнішнього середовища`,
+        type: `descriptive`,
+        typeLabel: `Дескриптивна`,
+        authors: `М. Ханнан, Дж. Фрімен`,
+        content: `Головним чинником виступають зовнішні обставини, які буквально диктують організації конкретну поведінку. Підприємство реагує та адаптується, щоб вижити в екології ринку.`
+      },
+      {
+        num: 10,
+        name: `Школа конфігурації (структурна)`,
+        type: `integrative`,
+        typeLabel: `Інтегративна`,
+        authors: `А. Чандлер, Г. Мінцберг`,
+        content: `Поєднує всі дев'ять підходів: формування стратегії розглядається як процес трансформації. Залежно від розміру, зрілості та контексту підприємство обирає відповідний спосіб стратегування.`
+      }
+    ];
+
+    const QUIZ_DATA = [
+      {
+        q: `Які два аспекти обов'язково повинна поєднувати в собі ефективна стратегія підприємства?`,
+        options: [
+          `Виключно жорсткий п'ятирічний бюджет і штатний розпис`,
+          `Заплановану продуману лінію поведінки та здатність реагувати на незаплановане нове`,
+          `Тільки інтуїцію власника без жодного аналізу ринку`,
+          `Копіювання дій головного конкурента та скорочення витрат на маркетинг`
+        ],
+        correct: 1,
+        explanation: `Неможливо заздалегідь передбачити кожну деталь майбутнього, тому стратегія поєднує заплановану траєкторію з гнучкою реакцією на нові виклики та можливості.`
+      },
+      {
+        q: `На якому рівні стратегічної ієрархії приймається рішення щодо вибору конкурентної переваги (лідерство за витратами, диференціація чи фокусування)?`,
+        options: [
+          `На корпоративному (загальнофірмовому) рівні`,
+          `На рівні бізнес-стратегії (для окремих напрямів діяльності / СОБ)`,
+          `На рівні оперативного графіка цеху`,
+          `Виключно у функціональній кадровій стратегії`
+        ],
+        correct: 1,
+        explanation: `Корпоративна стратегія стосується портфеля бізнесів (зростання, стабілізація, скорочення), а бізнес-стратегія визначає спосіб конкуренції в окремій стратегічній одиниці бізнесу.`
+      },
+      {
+        q: `Чому етап реалізації стратегії вважається найскладнішим у циклі стратегічного управління?`,
+        options: [
+          `Оскільки він вимагає лише підписання звіту для акціонерів`,
+          `Через необхідність практичних змін: перерозподілу ресурсів, перебудови структури та мотивації персоналу`,
+          `Тому що на цьому етапі ще не визначена місія підприємства`,
+          `Оскільки аналіз зовнішнього середовища заборонено проводити повторно`
+        ],
+        correct: 1,
+        explanation: `Реалізація переводить стратегічний задум у реальні організаційні зміни, що часто наштовхується на опір персоналу, обмеження бюджету та інерцію старої структури.`
+      },
+      {
+        q: `На яке фундаментальне питання відповідає місія підприємства?`,
+        options: [
+          `Якою буде сума амортизації обладнання через рік?`,
+          `Навіщо існує компанія і яку цінність вона створює для споживачів та суспільства?`,
+          `Який відсоток премії отримає відділ збуту за підсумками кварталу?`,
+          `Скільки постачальників має бути в тендері на закупівлю сировини?`
+        ],
+        correct: 1,
+        explanation: `Місія відображає сенс існування підприємства, його філософію, продукти, ринки, технології та цінності зовнішнього спрямування.`
+      },
+      {
+        q: `Яка вимога є обов'язковою під час розгортання дерева стратегічних цілей?`,
+        options: [
+          `Формулювати способи отримання результату замість самого результату`,
+          `Реалізація підцілей нижчого рівня має бути необхідною й достатньою умовою досягнення цілей попереднього рівня`,
+          `Вилучити фінансову підсистему з дерева цілей`,
+          `Встановлювати цілі без прив'язки до строків та вимірних індикаторів`
+        ],
+        correct: 1,
+        explanation: `Ієрархія дерева цілей будується так, щоб виконання підцілей по підсистемах логічно гарантувало досягнення генеральної мети (із формулюванням бажаних результатів за SMART).`
+      },
+      {
+        q: `Яку систему управління доцільно застосовувати в умовах динамічного середовища при рівні нестабільності 2,0–3,0 бали?`,
+        options: [
+          `Управління на засадах екстраполяції (продовження минулих трендів)`,
+          `Управління на основі передбачення змін (стратегічне планування й альтернативи)`,
+          `Повну відмову від будь-якого аналізу середовища`,
+          `Виключно ручне щоденне регулювання без цілей`
+        ],
+        correct: 1,
+        explanation: `При 1,5–2 бали достатньо управління за цілями, а при 2–3 балах потрібне управління на основі передбачення змін із прогнозуванням та розробкою альтернативних стратегій.`
+      },
+      {
+        q: `Що означає поняття «стратегічна прогалина» у стратегічному менеджменті?`,
+        options: [
+          `Відсутність відділу маркетингу в структурі фірми`,
+          `Інтервал між можливостями, зумовленими поточними тенденціями зростання, та бажаними стратегічними орієнтирами`,
+          `Період планового ремонту виробничої лінії`,
+          `Помилка в бухгалтерському балансі за минулий рік`
+        ],
+        correct: 1,
+        explanation: `Стратегічна прогалина показує розрив між тим, куди бізнес прийде «за інерцією», і тим, де він прагне опинитися в довгостроковій перспективі.`
+      },
+      {
+        q: `У чому полягає ключова перевага управління за «слабкими сигналами» в умовах високої турбулентності?`,
+        options: [
+          `Воно дозволяє взагалі не витрачати кошти на моніторинг`,
+          `Воно дає змогу виявити ранні ознаки змін і діяти превентивно, до того як сигнал стане жорстким фактом`,
+          `Воно гарантує незмінність цін на сировину`,
+          `Воно замінює собою необхідність формулювати місію`
+        ],
+        correct: 1,
+        explanation: `Слабкі сигнали з часом перетворюються на сильні; превентивна реакція дозволяє сформувати майбутнє та підготуватися до кризи завчасно.`
+      },
+      {
+        q: `Які три школи за класифікацією Г. Мінцберга належать до прескриптивних (нормативних)?`,
+        options: [
+          `Школа підприємництва, когнітивна та школа культури`,
+          `Школа дизайну, школа планування та школа позиціонування`,
+          `Школа влади, школа навчання та школа середовища`,
+          `Школа конфігурації, когнітивна та школа дизайну`
+        ],
+        correct: 1,
+        explanation: `Прескриптивні школи (дизайну, планування, позиціонування) описують раціонально-нормативний процес того, як стратегія повинна формуватися.`
+      },
+      {
+        q: `Яка школа стратегічного менеджменту розглядає формування стратегії як процес трансформації та поєднує всі інші підходи залежно від обставин?`,
+        options: [
+          `Школа дизайну (К. Ендрюс)`,
+          `Школа конфігурації (структурна школа)`,
+          `Школа зовнішнього середовища`,
+          `Когнітивна школа`
+        ],
+        correct: 1,
+        explanation: `Школа конфігурації інтегративна: вона стверджує, що вибір методу формування стратегії залежить від розміру, зрілості організації та етапу її трансформації.`
+      }
+    ];
+
+    // --- STATE ---
+    let appState = {
+      studied: { q1: false, q2: false, q3: false, q4: false },
+      activeStage: 0,
+      activeTreeBranch: 'prod',
+      turbulence: 2.5,
+      schoolFilter: 'all',
+      quizAnswers: {}
+    };
+
+    // --- PERSISTENCE HELPERS ---
+    async function persistState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === 'function') {
+          await window.notebookAppApi.setAppState(appState);
+        }
+      } catch (err) {
+        // Ignore persistence error in non-host environments
+      }
+    }
+
+    // --- NAVIGATION & STUDY PROGRESS ---
+    function updateProgressUI() {
+      const keys = ['q1', 'q2', 'q3', 'q4'];
+      let done = 0;
+      keys.forEach(function (k) {
+        const isDone = Boolean(appState.studied[k]);
+        if (isDone) done += 1;
+        const btn = document.getElementById('btn-study-' + k);
+        const navCard = document.getElementById('nav-card-' + k);
+        const navStatus = document.getElementById('nav-status-' + k);
+        if (btn) {
+          btn.setAttribute('aria-pressed', isDone ? 'true' : 'false');
+          btn.textContent = isDone ? 'Опрацьовано ✓' : 'Позначити опрацьованим';
+        }
+        if (navCard) {
+          navCard.classList.toggle('is-studied', isDone);
+        }
+        if (navStatus) {
+          navStatus.textContent = isDone ? 'ГОТОВО' : '';
+        }
+      });
+
+      const pct = Math.round((done / keys.length) * 100);
+      const label = document.getElementById('study-progress-label');
+      const fill = document.getElementById('study-progress-fill');
+      const barWrap = document.getElementById('study-progress-bar-wrap');
+      if (label) label.textContent = `Прогрес: ${done} з 4 питань опрацьовано`;
+      if (fill) fill.style.width = `${pct}%`;
+      if (barWrap) barWrap.setAttribute('aria-valuenow', String(done));
+    }
+
+    function toggleStudied(qKey) {
+      appState.studied[qKey] = !appState.studied[qKey];
+      updateProgressUI();
+      persistState();
+    }
+
+    // --- SECTION 1: 8-STAGE CYCLE ---
+    function selectStage(idx) {
+      const safeIdx = Math.max(0, Math.min(STAGES_DATA.length - 1, idx));
+      appState.activeStage = safeIdx;
+      const stage = STAGES_DATA[safeIdx];
+
+      for (let i = 0; i < STAGES_DATA.length; i++) {
+        const btn = document.getElementById('stage-btn-' + i);
+        if (btn) btn.classList.toggle('active', i === safeIdx);
+
+        const svgNode = document.getElementById('svg-stage-' + i);
+        if (svgNode) {
+          const rect = svgNode.querySelector('rect');
+          const texts = svgNode.querySelectorAll('text');
+          if (rect) {
+            rect.setAttribute('fill', i === safeIdx ? 'var(--primary-container)' : 'var(--surface-container-low)');
+            rect.setAttribute('stroke', i === safeIdx ? 'var(--outline)' : 'var(--outline-variant)');
+          }
+          if (texts.length > 0) {
+            texts[0].setAttribute('fill', i === safeIdx ? 'var(--on-surface)' : 'var(--secondary)');
+          }
+        }
+      }
+
+      const elNum = document.getElementById('stage-detail-num');
+      const elPhase = document.getElementById('stage-detail-phase');
+      const elTitle = document.getElementById('stage-detail-title');
+      const elSummary = document.getElementById('stage-detail-summary');
+      const elTools = document.getElementById('stage-detail-tools');
+      const elOutput = document.getElementById('stage-detail-output');
+
+      if (elNum) elNum.textContent = stage.num;
+      if (elPhase) elPhase.textContent = stage.phase;
+      if (elTitle) elTitle.textContent = stage.title;
+      if (elSummary) elSummary.textContent = stage.summary;
+      if (elTools) elTools.textContent = stage.tools;
+      if (elOutput) elOutput.textContent = stage.output;
+
+      persistState();
+    }
+
+    function nextStage() {
+      selectStage((appState.activeStage + 1) % STAGES_DATA.length);
+    }
+
+    function prevStage() {
+      selectStage((appState.activeStage - 1 + STAGES_DATA.length) % STAGES_DATA.length);
+    }
+
+    // --- SECTION 2: GOAL TREE & MISSION ---
+    function selectTreeBranch(branchKey) {
+      if (!TREE_BRANCHES[branchKey]) return;
+      appState.activeTreeBranch = branchKey;
+      const b = TREE_BRANCHES[branchKey];
+
+      const keys = ['prod', 'mkt', 'hr', 'fin'];
+      keys.forEach(function (k) {
+        const node = document.getElementById('tree-node-' + k);
+        if (!node) return;
+        const rect = node.querySelector('rect');
+        const texts = node.querySelectorAll('text');
+        if (rect) {
+          rect.setAttribute('fill', k === branchKey ? 'var(--primary-container)' : 'var(--surface-container-low)');
+          rect.setAttribute('stroke', k === branchKey ? 'var(--outline)' : 'var(--outline-variant)');
+        }
+        if (texts.length > 0) {
+          texts[0].setAttribute('fill', k === branchKey ? 'var(--on-surface)' : 'var(--secondary)');
+        }
+      });
+
+      const subA = document.getElementById('svg-subgoal-a');
+      const subB = document.getElementById('svg-subgoal-b');
+      const taskA = document.getElementById('svg-task-a');
+      const taskB = document.getElementById('svg-task-b');
+      if (subA) subA.textContent = b.subA;
+      if (subB) subB.textContent = b.subB;
+      if (taskA) taskA.textContent = b.taskA;
+      if (taskB) taskB.textContent = b.taskB;
+
+      const dTitle = document.getElementById('tree-detail-title');
+      const dDesc = document.getElementById('tree-detail-desc');
+      const dKeyGoal = document.getElementById('tree-detail-keygoal');
+      const dTasks = document.getElementById('tree-detail-tasks');
+      if (dTitle) dTitle.textContent = b.title;
+      if (dDesc) dDesc.textContent = b.desc;
+      if (dKeyGoal) dKeyGoal.textContent = b.keyGoal;
+      if (dTasks) {
+        dTasks.innerHTML = '';
+        b.tasks.forEach(function (t) {
+          const li = document.createElement('li');
+          li.textContent = t;
+          dTasks.appendChild(li);
+        });
+      }
+      persistState();
+    }
+
+    function loadMissionPreset(key, btnEl) {
+      const preset = MISSION_PRESETS[key];
+      if (!preset) return;
+      const parent = btnEl ? btnEl.parentElement : null;
+      if (parent) {
+        const chips = parent.querySelectorAll('.btn-chip');
+        chips.forEach(function (c) { c.classList.remove('active'); });
+      }
+      if (btnEl) btnEl.classList.add('active');
+
+      const elName = document.getElementById('mission-name');
+      const elProb = document.getElementById('mission-problem');
+      const elProd = document.getElementById('mission-product');
+      const elStd = document.getElementById('mission-standard');
+      if (elName) elName.value = preset.name;
+      if (elProb) elProb.value = preset.problem;
+      if (elProd) elProd.value = preset.product;
+      if (elStd) elStd.value = preset.standard;
+
+      updateMissionText();
+    }
+
+    function updateMissionText() {
+      const elName = document.getElementById('mission-name');
+      const elProb = document.getElementById('mission-problem');
+      const elProd = document.getElementById('mission-product');
+      const elStd = document.getElementById('mission-standard');
+      const preview = document.getElementById('mission-preview');
+      if (!preview) return;
+
+      const name = (elName && elName.value.trim()) ? elName.value.trim() : `підприємства`;
+      const problem = (elProb && elProb.value.trim()) ? elProb.value.trim() : `розв'язанні ключових соціально-економічних завдань`;
+      const product = (elProd && elProd.value.trim()) ? elProd.value.trim() : `конкурентоспроможної продукції`;
+      const standard = (elStd && elStd.value.trim()) ? elStd.value.trim() : `високої якості та надійності`;
+
+      preview.textContent = `Місія ${name} полягає у забезпеченні сталого економічного зростання та ${problem} за допомогою створення й реалізації ${product}, що відповідають вимогам ${standard} і формують довгострокову цінність для споживачів та суспільства.`;
+    }
+
+    // --- SECTION 3: TURBULENCE SIMULATOR ---
+    function syncTurbulenceFromSlider(val) {
+      const numEl = document.getElementById('input-turbulence');
+      const num = Math.max(1.0, Math.min(5.0, parseFloat(val) || 2.5));
+      if (numEl) numEl.value = num.toFixed(1);
+      applyTurbulenceState(num);
+    }
+
+    function syncTurbulenceFromNumber(val) {
+      const sliderEl = document.getElementById('slider-turbulence');
+      const num = Math.max(1.0, Math.min(5.0, parseFloat(val) || 2.5));
+      if (sliderEl) sliderEl.value = num.toFixed(1);
+      applyTurbulenceState(num);
+    }
+
+    function applyTurbulenceState(val) {
+      appState.turbulence = val;
+      const badge = document.getElementById('turb-badge');
+      const sysTitle = document.getElementById('turb-system-title');
+      const sysDesc = document.getElementById('turb-system-desc');
+      const barDet = document.getElementById('turb-bar-det');
+      const barStoch = document.getElementById('turb-bar-stoch');
+      const detText = document.getElementById('turb-det-text');
+      const stochText = document.getElementById('turb-stoch-text');
+      const decisions = document.getElementById('turb-decisions');
+
+      // Calculate deterministic vs stochastic ratio
+      const detPct = Math.round(95 - (val - 1) * 18);
+      const stochPct = 100 - detPct;
+
+      let regimeBadge = '';
+      let title = '';
+      let desc = '';
+      let decText = '';
+
+      if (val < 1.5) {
+        regimeBadge = `Слабка нестабільність (${val.toFixed(1)} бала)`;
+        title = `Управління на засадах екстраполяції`;
+        desc = `Застосовується у передбачуваному середовищі. Майбутнє розглядається як лінійне продовження минулих тенденцій, а головним інструментом є класичне довгострокове планування.`;
+        decText = `Регулярні планові рішення, екстраполяція обсягів збуту та витрат, помірні коригування.`;
+      } else if (val < 2.0) {
+        regimeBadge = `Помірна нестабільність (${val.toFixed(1)} бала)`;
+        title = `Система управління за цілями`;
+        desc = `Доцільна при рівні нестабільності 1,5–2,0 бали. Фокусується на фіксації чітких цільових нормативів (KPI) для підрозділів та контролі відхилень від плану.`;
+        decText = `Регулярні планові рішення, управління за відхиленнями, координація ресурсів за деревом цілей.`;
+      } else if (val <= 3.0) {
+        regimeBadge = `Динамічне середовище (${val.toFixed(1)} бала)`;
+        title = `Управління на основі передбачення змін`;
+        desc = `Використовується при рівні нестабільності 2,0–3,0 бали. Замість простого продовження минулого компанія аналізує зовнішні фактори, прогнозує зсуви та формує альтернативні стратегії.`;
+        decText = `Вибір стратегічних позицій, портфельний аналіз, розробка альтернативних планів та сценаріїв.`;
+      } else {
+        regimeBadge = `Висока турбулентність (${val.toFixed(1)} бала)`;
+        title = `Управління за слабкими сигналами та в реальному часі`;
+        desc = `Необхідне в умовах несподіваних криз і швидких технологічних чи воєнних зсувів. Підприємство організовує сканування горизонту для раннього виявлення слабких сигналів і превентивної дії.`;
+        decText = `Гнучкі рішення, сценарне планування, експерименти, антикризове управління та швидка реструктуризація.`;
+      }
+
+      if (badge) badge.textContent = regimeBadge;
+      if (sysTitle) sysTitle.textContent = title;
+      if (sysDesc) sysDesc.textContent = desc;
+      if (decisions) decisions.textContent = decText;
+      if (barDet) barDet.style.width = `${detPct}%`;
+      if (barStoch) barStoch.style.width = `${stochPct}%`;
+      if (detText) detText.textContent = `Детермінована (план): ${detPct}%`;
+      if (stochText) stochText.textContent = `Стохастична (адаптація): ${stochPct}%`;
+
+      // Update SVG Gap chart dynamically: higher turbulence drops inertial trajectory lower, widening the strategic gap
+      const currentEndY = Math.round(115 + (val - 1) * 23);
+      const ctrlY = Math.round(150 + (val - 1) * 14);
+      const gapCurrent = document.getElementById('svg-gap-current');
+      const gapArea = document.getElementById('svg-gap-area');
+      const gapLine = document.getElementById('svg-gap-line');
+      const dotCurrent = document.getElementById('svg-dot-current');
+      const lblCurrent = document.getElementById('svg-label-current');
+      const lblGap = document.getElementById('svg-label-gap');
+
+      if (gapCurrent) gapCurrent.setAttribute('d', `M 50 190 Q 250 ${ctrlY} 455 ${currentEndY}`);
+      if (gapArea) gapArea.setAttribute('d', `M 50 190 Q 250 130 455 48 L 455 ${currentEndY} Q 250 ${ctrlY} 50 190 Z`);
+      if (gapLine) gapLine.setAttribute('y2', String(currentEndY));
+      if (dotCurrent) dotCurrent.setAttribute('cy', String(currentEndY));
+      if (lblCurrent) lblCurrent.setAttribute('y', String(Math.min(212, currentEndY + 20)));
+      if (lblGap) lblGap.setAttribute('y', String(Math.round((48 + currentEndY) / 2)));
+
+      persistState();
+    }
+
+    // --- SECTION 4: MINTZBERG SCHOOLS TABLE ---
+    function renderSchoolsTable(filterType) {
+      const tbody = document.getElementById('schools-tbody');
+      const countLbl = document.getElementById('schools-count-label');
+      if (!tbody) return;
+
+      const list = filterType === 'all'
+        ? SCHOOLS_DATA
+        : SCHOOLS_DATA.filter(function (s) { return s.type === filterType; });
+
+      tbody.innerHTML = '';
+      list.forEach(function (s) {
+        const tr = document.createElement('tr');
+        const badgeClass = s.type === 'prescriptive'
+          ? 'tag tag-prescriptive'
+          : (s.type === 'descriptive' ? 'tag tag-descriptive' : 'tag tag-integrative');
+
+        tr.innerHTML = `
+          <td class="num-cell">${s.num < 10 ? '0' + s.num : s.num}</td>
+          <td><strong>${s.name}</strong></td>
+          <td><span class="${badgeClass}">${s.typeLabel}</span></td>
+          <td>${s.authors}</td>
+          <td>${s.content}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      if (countLbl) {
+        countLbl.textContent = `Показано: ${list.length} із ${SCHOOLS_DATA.length} шкіл`;
+      }
+    }
+
+    function filterSchools(filterType, btnEl) {
+      appState.schoolFilter = filterType;
+      if (btnEl && btnEl.parentElement) {
+        const chips = btnEl.parentElement.querySelectorAll('.btn-chip');
+        chips.forEach(function (c) { c.classList.remove('active'); });
+      }
+      if (btnEl) btnEl.classList.add('active');
+      renderSchoolsTable(filterType);
+      persistState();
+    }
+
+    // --- SECTION 6: QUIZ ---
+    function renderQuiz() {
+      const container = document.getElementById('quiz-container');
+      if (!container) return;
+      container.innerHTML = '';
+
+      QUIZ_DATA.forEach(function (item, qIdx) {
+        const card = document.createElement('div');
+        card.className = 'quiz-card';
+        const chosen = appState.quizAnswers[qIdx];
+        const isAnswered = typeof chosen === 'number';
+
+        const head = document.createElement('div');
+        head.className = 'quiz-question-head';
+        head.innerHTML = `
+          <span class="index-num">${qIdx + 1 < 10 ? '0' + (qIdx + 1) : (qIdx + 1)}</span>
+          <h4 style="margin: 0;">${item.q}</h4>
+        `;
+        card.appendChild(head);
+
+        const optsDiv = document.createElement('div');
+        optsDiv.className = 'quiz-options';
+
+        item.options.forEach(function (optText, oIdx) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'quiz-opt-btn';
+          btn.textContent = optText;
+          if (isAnswered) {
+            btn.disabled = true;
+            if (oIdx === item.correct) {
+              btn.classList.add('is-correct');
+            } else if (oIdx === chosen) {
+              btn.classList.add('is-wrong');
+            }
+          }
+          btn.setAttribute('onclick', `answerQuiz(${qIdx}, ${oIdx})`);
+          optsDiv.appendChild(btn);
+        });
+        card.appendChild(optsDiv);
+
+        if (isAnswered) {
+          const fb = document.createElement('div');
+          const ok = chosen === item.correct;
+          fb.className = `quiz-feedback ${ok ? 'correct' : 'wrong'}`;
+          fb.textContent = (ok ? 'Правильно! ' : 'Неправильно. ') + item.explanation;
+          card.appendChild(fb);
+        }
+
+        container.appendChild(card);
+      });
+
+      updateQuizScoreboard();
+    }
+
+    function answerQuiz(qIdx, oIdx) {
+      if (typeof appState.quizAnswers[qIdx] === 'number') return;
+      appState.quizAnswers[qIdx] = oIdx;
+      renderQuiz();
+      persistState();
+    }
+
+    function updateQuizScoreboard() {
+      const total = QUIZ_DATA.length;
+      let answeredCount = 0;
+      let correctCount = 0;
+      for (let i = 0; i < total; i++) {
+        if (typeof appState.quizAnswers[i] === 'number') {
+          answeredCount += 1;
+          if (appState.quizAnswers[i] === QUIZ_DATA[i].correct) {
+            correctCount += 1;
+          }
+        }
+      }
+
+      const disp = document.getElementById('quiz-score-display');
+      const statusTxt = document.getElementById('quiz-status-text');
+      const fill = document.getElementById('quiz-progress-fill');
+      const navScore = document.getElementById('nav-quiz-score');
+
+      if (disp) disp.textContent = `${correctCount} / ${total}`;
+      if (fill) fill.style.width = `${Math.round((answeredCount / total) * 100)}%`;
+      if (navScore) navScore.textContent = answeredCount > 0 ? `${correctCount}/${total}` : '';
+
+      if (statusTxt) {
+        if (answeredCount === 0) {
+          statusTxt.textContent = `Оберіть варіанти відповідей у картках нижче.`;
+        } else if (answeredCount < total) {
+          statusTxt.textContent = `Дано відповідей: ${answeredCount} з ${total}. Продовжуйте перевірку!`;
+        } else {
+          const pct = Math.round((correctCount / total) * 100);
+          statusTxt.textContent = `Тест завершено! Ваш результат: ${correctCount} з ${total} (${pct}%).`;
+        }
+      }
+    }
+
+    function resetQuiz(btn) {
+      if (btn && btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.textContent = 'Натисніть ще раз для скидання';
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = 'false';
+        btn.textContent = 'Скинути результати тесту';
+      }
+      appState.quizAnswers = {};
+      renderQuiz();
+      persistState();
+    }
+
+    // --- SCROLL REVEAL ---
+    function setupRevealObserver() {
+      if (!('IntersectionObserver' in window)) return;
+      const blocks = document.querySelectorAll('.reveal-block');
+      const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.remove('pre-reveal');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+
+      blocks.forEach(function (b) {
+        const rect = b.getBoundingClientRect();
+        if (rect.top > window.innerHeight) {
+          b.classList.add('pre-reveal');
+        }
+        observer.observe(b);
+      });
+    }
+
+    // --- INIT ---
+    async function initApp() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === 'object') {
+            if (saved.studied) appState.studied = Object.assign(appState.studied, saved.studied);
+            if (typeof saved.activeStage === 'number') appState.activeStage = saved.activeStage;
+            if (saved.activeTreeBranch) appState.activeTreeBranch = saved.activeTreeBranch;
+            if (typeof saved.turbulence === 'number') appState.turbulence = saved.turbulence;
+            if (saved.schoolFilter) appState.schoolFilter = saved.schoolFilter;
+            if (saved.quizAnswers) appState.quizAnswers = saved.quizAnswers;
+          }
+        }
+      } catch (err) {
+        // Fallback to default state
+      }
+
+      updateProgressUI();
+      selectStage(appState.activeStage);
+      selectTreeBranch(appState.activeTreeBranch);
+      updateMissionText();
+      syncTurbulenceFromSlider(appState.turbulence);
+      renderSchoolsTable(appState.schoolFilter);
+      renderQuiz();
+      setupRevealObserver();
+
+      // Sync school filter button active state
+      const filterBtns = document.querySelectorAll('#q4 .filter-row .btn-chip');
+      filterBtns.forEach(function (b) {
+        const onclickAttr = b.getAttribute('onclick') || '';
+        b.classList.toggle('active', onclickAttr.indexOf("'" + appState.schoolFilter + "'") !== -1);
+      });
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === 'function') {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
